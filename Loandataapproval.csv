@@ -1,0 +1,1001 @@
+,loan_id,gender,married,education,dependents,self_employed,applicant_income,coapplicant_income,loan_amount,loan_amount_term,credit_history,property_area,loan_status
+0,LI8714,Female,Yes,Not Graduate,2,No,12326,12843,42108,120,Bad,Urban,Rejected
+1,LI8479,Male,Yes,Not Graduate,3,No,37842,20026,67683,360,Good,Rural,Rejected
+2,LI8796,Female,Yes,Not Graduate,1,Yes,20415,37926,40508,360,Bad,Urban,Approved
+3,LI9002,Female,No,Not Graduate,2,No,35217,13527,58331,60,Bad,Urban,Rejected
+4,LI9412,Female,No,Not Graduate,3,No,47613,14437,59403,36,Bad,Urban,Approved
+5,LI1587,Female,Yes,Not Graduate,3,Yes,26440,30095,34129,36,Good,Rural,Rejected
+6,LI8982,Female,Yes,Not Graduate,3,No,31900,27045,66796,120,Bad,Rural,Rejected
+7,LI3125,Female,No,Not Graduate,1,No,11469,17811,35724,12,Bad,Urban,Rejected
+8,LI2214,Male,No,Not Graduate,3,No,49951,38379,36530,360,Good,Rural,Rejected
+9,LI2964,Male,Yes,Not Graduate,1,No,37020,37058,61803,60,Good,Rural,Approved
+10,LI1437,Male,No,Not Graduate,1,No,15269,34751,40864,360,Good,Rural,Rejected
+11,LI1193,Female,Yes,Graduate,3,No,36130,14588,55581,36,Good,Rural,Approved
+12,LI1387,Male,No,Not Graduate,2,No,31313,37527,39411,120,Bad,Urban,Rejected
+13,LI3530,Female,Yes,Not Graduate,3,No,38263,18483,62821,120,Good,Urban,Approved
+14,LI7127,Male,No,Graduate,3,Yes,47910,32395,36373,240,Bad,Urban,Approved
+15,LI9852,Male,Yes,Not Graduate,2,No,39271,29640,30081,12,Good,Rural,Approved
+16,LI5293,Female,No,Graduate,2,No,26240,37373,71890,360,Good,Urban,Approved
+17,LI7639,Female,No,Not Graduate,3,Yes,29731,17329,55472,36,Good,Urban,Rejected
+18,LI1840,Male,Yes,Not Graduate,3,No,28283,18886,74673,240,Bad,Urban,Rejected
+19,LI4917,Male,No,Not Graduate,3,No,19126,33352,62673,240,Good,Urban,Approved
+20,LI2821,Female,Yes,Graduate,2,No,23428,26177,67724,36,Bad,Rural,Rejected
+21,LI9430,Female,Yes,Graduate,2,No,25267,14933,41023,36,Good,Urban,Rejected
+22,LI5054,Female,No,Graduate,1,No,11150,37380,57220,60,Bad,Urban,Rejected
+23,LI1598,Female,No,Graduate,1,No,30693,15483,56038,120,Bad,Rural,Approved
+24,LI6996,Male,Yes,Graduate,1,Yes,11316,30331,25409,360,Bad,Rural,Rejected
+25,LI7118,Female,Yes,Graduate,2,No,40131,18473,55751,12,Bad,Rural,Approved
+26,LI5380,Female,No,Graduate,2,No,47258,22166,59612,360,Good,Rural,Approved
+27,LI9275,Female,No,Graduate,3,Yes,43612,29047,49737,36,Bad,Urban,Rejected
+28,LI2116,Female,Yes,Not Graduate,2,No,37223,19660,46535,360,Bad,Rural,Rejected
+29,LI1905,Male,Yes,Graduate,2,No,32886,19617,62885,240,Good,Rural,Approved
+30,LI5449,Male,Yes,Not Graduate,2,No,41313,36170,61145,360,Bad,Urban,Approved
+31,LI1130,Male,No,Not Graduate,1,Yes,20439,27906,59591,240,Bad,Rural,Rejected
+32,LI4734,Female,Yes,Graduate,1,Yes,25537,30214,48704,60,Bad,Rural,Rejected
+33,LI4949,Female,Yes,Not Graduate,1,No,46478,30764,70374,360,Bad,Urban,Approved
+34,LI8120,Male,Yes,Graduate,1,No,21980,26112,60416,360,Good,Urban,Approved
+35,LI7945,Female,No,Not Graduate,1,Yes,45681,31765,71088,36,Bad,Urban,Approved
+36,LI2790,Male,No,Not Graduate,3,No,34593,35444,71054,120,Bad,Rural,Rejected
+37,LI6619,Female,No,Graduate,1,Yes,12204,15317,40129,60,Good,Urban,Approved
+38,LI3198,Female,Yes,Graduate,1,Yes,21662,15829,29757,120,Good,Urban,Rejected
+39,LI9635,Female,Yes,Not Graduate,1,Yes,39870,33124,36514,12,Good,Urban,Rejected
+40,LI4888,Female,Yes,Graduate,1,No,30638,27209,39458,12,Bad,Urban,Rejected
+41,LI9427,Female,No,Graduate,1,No,12032,38593,55869,240,Good,Rural,Rejected
+42,LI3267,Male,Yes,Graduate,2,No,49635,21707,54144,36,Bad,Rural,Rejected
+43,LI8143,Female,Yes,Not Graduate,2,Yes,34205,25736,56490,60,Bad,Rural,Approved
+44,LI4539,Female,No,Graduate,3,No,45350,31696,31952,120,Good,Urban,Rejected
+45,LI2394,Male,No,Graduate,3,No,36848,11798,43057,12,Bad,Urban,Rejected
+46,LI4602,Female,No,Not Graduate,1,Yes,27029,33580,63441,36,Bad,Urban,Approved
+47,LI5822,Male,Yes,Not Graduate,3,No,39669,34373,64168,240,Bad,Rural,Rejected
+48,LI7298,Female,No,Graduate,1,Yes,37566,14140,28615,120,Bad,Rural,Rejected
+49,LI5521,Female,Yes,Graduate,2,Yes,37260,10580,25467,240,Bad,Rural,Approved
+50,LI2535,Male,Yes,Graduate,1,Yes,10951,10408,60807,24,Bad,Urban,Rejected
+51,LI7311,Male,No,Graduate,3,Yes,33263,25059,42967,24,Good,Rural,Rejected
+52,LI1670,Male,Yes,Graduate,2,No,25107,28907,44536,240,Bad,Rural,Approved
+53,LI7981,Female,Yes,Not Graduate,1,Yes,16913,21549,73700,120,Bad,Urban,Approved
+54,LI2207,Female,No,Not Graduate,3,No,14869,16488,73863,24,Good,Urban,Approved
+55,LI9218,Female,Yes,Graduate,3,No,33997,11046,39870,24,Good,Urban,Approved
+56,LI6108,Female,Yes,Graduate,3,No,12603,15131,31192,60,Good,Rural,Rejected
+57,LI7505,Male,Yes,Graduate,2,No,42010,17623,45929,60,Good,Rural,Rejected
+58,LI3314,Female,No,Not Graduate,2,No,30350,23914,61443,12,Good,Rural,Rejected
+59,LI8332,Female,No,Not Graduate,2,No,44496,24710,42785,240,Good,Rural,Approved
+60,LI5695,Male,No,Not Graduate,2,No,41750,37232,73470,36,Good,Rural,Rejected
+61,LI4850,Male,Yes,Graduate,2,No,38644,11950,49319,60,Bad,Rural,Approved
+62,LI3330,Male,Yes,Not Graduate,1,Yes,49776,15859,35892,12,Good,Urban,Rejected
+63,LI7560,Female,Yes,Graduate,1,No,33019,31119,71550,60,Bad,Rural,Rejected
+64,LI4989,Female,Yes,Not Graduate,1,No,12882,10718,62593,24,Good,Rural,Approved
+65,LI5508,Male,No,Graduate,2,No,47448,23407,73788,240,Good,Rural,Rejected
+66,LI5310,Male,No,Not Graduate,2,Yes,11280,20286,30771,360,Bad,Rural,Rejected
+67,LI3210,Female,No,Not Graduate,2,Yes,19356,18222,53219,12,Bad,Urban,Approved
+68,LI1839,Female,Yes,Graduate,3,Yes,26199,25871,68863,12,Bad,Urban,Approved
+69,LI9133,Female,Yes,Not Graduate,3,Yes,16105,28309,35875,360,Good,Rural,Approved
+70,LI8923,Male,Yes,Not Graduate,3,Yes,41874,34185,60416,12,Bad,Rural,Approved
+71,LI7050,Female,Yes,Not Graduate,3,No,35476,24879,53114,360,Good,Urban,Approved
+72,LI9146,Female,Yes,Not Graduate,1,Yes,49613,27954,42301,12,Bad,Urban,Rejected
+73,LI9940,Female,No,Graduate,1,Yes,21780,28667,49455,36,Good,Rural,Rejected
+74,LI4154,Male,No,Graduate,1,No,38260,10148,68745,360,Good,Urban,Approved
+75,LI6883,Female,Yes,Graduate,3,No,40711,36835,43167,60,Bad,Urban,Rejected
+76,LI9724,Male,Yes,Graduate,3,Yes,37808,28560,49078,240,Good,Urban,Rejected
+77,LI5039,Female,Yes,Not Graduate,2,No,35384,24417,47728,12,Bad,Rural,Approved
+78,LI8736,Female,Yes,Graduate,1,Yes,14988,18235,43911,60,Bad,Rural,Approved
+79,LI9751,Male,Yes,Not Graduate,2,Yes,27696,38501,61542,360,Good,Rural,Rejected
+80,LI9958,Female,Yes,Graduate,1,No,33991,39091,59456,24,Good,Urban,Rejected
+81,LI2810,Female,No,Not Graduate,1,Yes,18029,29151,28481,60,Good,Rural,Approved
+82,LI1104,Female,Yes,Not Graduate,2,No,20645,20731,38525,12,Good,Rural,Approved
+83,LI7463,Male,Yes,Graduate,1,No,41791,28646,39812,360,Good,Urban,Approved
+84,LI9851,Female,No,Not Graduate,2,Yes,34178,26276,29580,24,Bad,Urban,Approved
+85,LI7010,Male,No,Not Graduate,2,No,33615,30169,68933,24,Good,Urban,Rejected
+86,LI3925,Male,Yes,Graduate,3,No,41977,17053,26661,60,Bad,Urban,Approved
+87,LI9412,Female,No,Not Graduate,2,Yes,34755,35897,32239,60,Good,Rural,Approved
+88,LI1576,Male,Yes,Graduate,1,Yes,16773,11261,38382,12,Bad,Rural,Approved
+89,LI9524,Male,Yes,Not Graduate,3,No,36150,37018,27139,60,Good,Rural,Approved
+90,LI7177,Male,No,Not Graduate,3,Yes,24194,17513,38932,360,Good,Urban,Approved
+91,LI1396,Female,Yes,Not Graduate,3,No,18275,23256,42391,360,Good,Rural,Rejected
+92,LI8796,Male,No,Not Graduate,2,Yes,17557,16722,49944,120,Bad,Rural,Rejected
+93,LI8734,Female,Yes,Graduate,2,Yes,27369,29671,31817,360,Good,Rural,Approved
+94,LI3623,Female,No,Not Graduate,3,No,45576,24031,62469,12,Bad,Rural,Approved
+95,LI1014,Male,Yes,Not Graduate,2,No,27644,25706,33539,24,Bad,Urban,Rejected
+96,LI1516,Male,No,Graduate,3,Yes,36528,26555,26824,24,Good,Urban,Approved
+97,LI7856,Female,No,Graduate,3,No,18006,36377,44086,240,Bad,Urban,Approved
+98,LI4649,Male,Yes,Graduate,3,No,37550,13261,49054,60,Bad,Rural,Rejected
+99,LI9064,Male,Yes,Not Graduate,1,Yes,23090,10024,65336,24,Good,Urban,Approved
+100,LI7143,Female,Yes,Graduate,3,No,35406,10058,38929,36,Good,Rural,Rejected
+101,LI6657,Male,No,Graduate,3,No,48533,13089,72822,36,Good,Rural,Approved
+102,LI6043,Female,Yes,Graduate,3,No,43528,16065,60028,12,Bad,Rural,Rejected
+103,LI4867,Male,No,Graduate,1,No,13203,32077,70834,60,Good,Urban,Rejected
+104,LI5060,Male,Yes,Graduate,3,No,22920,20226,35857,120,Bad,Urban,Rejected
+105,LI4205,Female,Yes,Not Graduate,2,Yes,16539,23954,57547,12,Bad,Urban,Approved
+106,LI3601,Male,No,Not Graduate,3,Yes,40767,21342,67896,24,Good,Urban,Approved
+107,LI6137,Female,Yes,Not Graduate,1,No,21224,30443,39290,360,Bad,Rural,Rejected
+108,LI5221,Male,Yes,Graduate,1,Yes,31596,30697,32739,60,Bad,Urban,Approved
+109,LI3496,Female,No,Not Graduate,3,No,37216,30719,38213,120,Good,Rural,Rejected
+110,LI3960,Male,No,Graduate,2,Yes,34519,21626,68417,120,Good,Urban,Rejected
+111,LI2245,Female,No,Graduate,3,No,48039,20858,58822,60,Bad,Urban,Rejected
+112,LI5089,Female,No,Graduate,1,No,24632,35478,57492,240,Good,Rural,Rejected
+113,LI7993,Female,No,Not Graduate,3,Yes,40234,12594,38597,12,Good,Rural,Rejected
+114,LI4860,Male,Yes,Not Graduate,2,Yes,25987,21915,47254,60,Good,Rural,Rejected
+115,LI1846,Male,Yes,Graduate,1,No,49560,18220,69325,12,Bad,Rural,Rejected
+116,LI9691,Female,Yes,Not Graduate,1,Yes,42886,19331,32536,60,Bad,Rural,Approved
+117,LI7240,Female,Yes,Graduate,1,No,15092,33341,53317,60,Bad,Urban,Rejected
+118,LI3344,Male,Yes,Graduate,3,No,44764,16773,70168,24,Bad,Rural,Approved
+119,LI6777,Female,No,Graduate,2,Yes,22090,29070,66098,240,Bad,Rural,Approved
+120,LI1992,Female,Yes,Graduate,1,Yes,42996,17538,25125,12,Bad,Rural,Rejected
+121,LI2531,Male,No,Not Graduate,3,Yes,33989,31128,52987,24,Bad,Rural,Rejected
+122,LI7752,Female,No,Not Graduate,3,Yes,14182,22440,33625,60,Good,Urban,Rejected
+123,LI6134,Male,Yes,Not Graduate,3,Yes,37206,22234,54307,240,Good,Urban,Rejected
+124,LI1597,Female,No,Graduate,3,Yes,18301,33139,42951,240,Bad,Rural,Rejected
+125,LI3783,Male,Yes,Graduate,1,No,34235,17755,71200,36,Good,Urban,Rejected
+126,LI7924,Female,Yes,Not Graduate,1,Yes,32706,28273,55370,12,Bad,Urban,Approved
+127,LI9170,Female,No,Graduate,1,No,25434,39619,54037,12,Bad,Urban,Rejected
+128,LI6112,Male,Yes,Not Graduate,3,Yes,26807,20920,61469,24,Good,Urban,Approved
+129,LI2207,Male,No,Not Graduate,1,Yes,21697,12767,46019,36,Bad,Rural,Approved
+130,LI4618,Female,No,Graduate,2,No,20298,26447,30471,240,Good,Rural,Approved
+131,LI8091,Male,No,Graduate,2,Yes,40881,19146,54354,12,Bad,Rural,Approved
+132,LI4859,Female,Yes,Not Graduate,2,No,47360,17001,52248,12,Bad,Urban,Rejected
+133,LI9518,Female,Yes,Not Graduate,3,No,24427,21354,65644,120,Bad,Urban,Rejected
+134,LI9704,Female,No,Graduate,3,No,14600,20361,64010,120,Bad,Urban,Rejected
+135,LI1011,Male,Yes,Not Graduate,3,No,12850,11534,38732,24,Good,Rural,Rejected
+136,LI9841,Male,No,Not Graduate,3,Yes,31772,30110,69134,240,Good,Urban,Rejected
+137,LI1002,Male,No,Not Graduate,2,Yes,14962,30010,48174,240,Bad,Urban,Approved
+138,LI7682,Male,No,Graduate,2,Yes,32861,15768,29133,36,Bad,Rural,Rejected
+139,LI3174,Female,Yes,Not Graduate,3,No,32133,39712,54015,24,Bad,Rural,Approved
+140,LI1342,Male,No,Not Graduate,2,Yes,27631,10912,27215,240,Bad,Urban,Approved
+141,LI7028,Male,No,Graduate,3,No,22525,18022,60150,240,Bad,Rural,Rejected
+142,LI7649,Male,No,Not Graduate,1,Yes,44701,27805,34067,36,Good,Urban,Rejected
+143,LI1099,Male,No,Graduate,1,No,21087,10517,54597,240,Good,Rural,Approved
+144,LI8622,Female,No,Not Graduate,3,No,46321,13198,72426,60,Bad,Rural,Approved
+145,LI3331,Male,No,Not Graduate,1,No,48656,12712,65303,36,Bad,Rural,Approved
+146,LI9669,Female,No,Graduate,3,No,42775,27099,31441,36,Bad,Urban,Approved
+147,LI1021,Male,No,Graduate,2,Yes,23859,14731,68298,12,Good,Urban,Approved
+148,LI7861,Male,Yes,Not Graduate,3,No,37789,17222,68941,60,Good,Urban,Rejected
+149,LI7150,Male,Yes,Not Graduate,3,No,40841,13862,60887,24,Good,Rural,Rejected
+150,LI7579,Male,Yes,Graduate,1,No,46958,10343,26294,36,Good,Urban,Rejected
+151,LI8615,Female,Yes,Not Graduate,1,No,42423,35282,66815,360,Good,Rural,Rejected
+152,LI4571,Female,Yes,Not Graduate,2,Yes,28801,28323,55515,360,Bad,Urban,Rejected
+153,LI3809,Female,No,Not Graduate,3,Yes,42368,39118,62197,360,Good,Rural,Approved
+154,LI3841,Female,No,Graduate,2,Yes,17170,15858,44783,60,Bad,Urban,Rejected
+155,LI1658,Female,No,Not Graduate,3,No,46012,36267,35805,60,Bad,Rural,Rejected
+156,LI6551,Female,Yes,Graduate,3,No,29475,32255,38314,24,Bad,Urban,Approved
+157,LI9543,Female,Yes,Not Graduate,3,Yes,33278,23190,68727,36,Good,Urban,Approved
+158,LI4590,Male,Yes,Not Graduate,2,Yes,37443,35655,73916,60,Good,Urban,Rejected
+159,LI9674,Male,No,Graduate,1,No,23579,10252,63603,24,Bad,Urban,Rejected
+160,LI8926,Male,No,Not Graduate,2,No,11077,18908,54170,36,Bad,Rural,Approved
+161,LI4390,Male,No,Graduate,1,Yes,44785,20482,46271,240,Good,Urban,Approved
+162,LI8222,Female,Yes,Graduate,3,No,33612,22250,58203,60,Good,Rural,Approved
+163,LI9564,Female,No,Not Graduate,3,Yes,17600,29295,47563,60,Good,Rural,Approved
+164,LI5342,Male,No,Not Graduate,1,No,31000,32008,74530,36,Good,Rural,Rejected
+165,LI7827,Male,No,Graduate,3,Yes,30038,17387,32872,240,Bad,Rural,Approved
+166,LI3360,Male,Yes,Graduate,3,Yes,15731,27998,53972,60,Good,Urban,Rejected
+167,LI7038,Male,Yes,Not Graduate,2,No,32130,31343,34849,360,Good,Urban,Rejected
+168,LI1356,Female,No,Not Graduate,1,Yes,47804,30001,53442,120,Bad,Urban,Approved
+169,LI3858,Male,No,Not Graduate,3,No,46447,26414,39092,24,Good,Rural,Rejected
+170,LI5420,Female,No,Not Graduate,2,Yes,45878,34550,35166,360,Bad,Rural,Rejected
+171,LI8311,Male,No,Not Graduate,3,Yes,17133,25070,26088,240,Good,Urban,Rejected
+172,LI6813,Female,No,Graduate,2,Yes,17514,16484,60526,36,Bad,Rural,Rejected
+173,LI2619,Female,Yes,Not Graduate,1,Yes,23062,19754,41025,12,Good,Rural,Approved
+174,LI8173,Female,No,Graduate,2,No,41976,21550,32649,120,Good,Rural,Approved
+175,LI2802,Female,Yes,Graduate,1,Yes,31730,18127,58981,60,Good,Rural,Approved
+176,LI9607,Female,No,Not Graduate,2,No,34449,37403,28497,240,Bad,Urban,Rejected
+177,LI6231,Male,No,Not Graduate,1,Yes,19313,32545,70386,240,Bad,Urban,Approved
+178,LI9132,Male,Yes,Not Graduate,2,No,20012,38794,25990,240,Bad,Urban,Rejected
+179,LI6284,Female,Yes,Graduate,3,No,48762,39834,34178,120,Good,Urban,Rejected
+180,LI9875,Male,Yes,Not Graduate,1,Yes,16994,31798,40871,24,Bad,Rural,Rejected
+181,LI9999,Male,No,Not Graduate,1,Yes,46708,30191,45865,120,Good,Urban,Rejected
+182,LI8121,Female,Yes,Not Graduate,1,Yes,49103,22956,33613,12,Bad,Urban,Rejected
+183,LI7371,Male,Yes,Not Graduate,3,No,33565,17560,68120,24,Good,Rural,Rejected
+184,LI7934,Female,Yes,Not Graduate,2,No,24683,22116,45521,360,Good,Urban,Rejected
+185,LI6088,Female,Yes,Not Graduate,2,Yes,10710,34369,26995,36,Bad,Urban,Rejected
+186,LI3599,Female,No,Graduate,2,Yes,28729,24326,45836,240,Good,Rural,Rejected
+187,LI3686,Female,Yes,Not Graduate,2,No,41494,18857,60852,60,Bad,Urban,Approved
+188,LI5584,Female,No,Not Graduate,1,Yes,47515,11470,30678,12,Good,Rural,Approved
+189,LI3509,Male,No,Graduate,2,No,35152,29694,62744,240,Good,Rural,Rejected
+190,LI7569,Female,Yes,Graduate,3,No,11179,10666,62242,36,Bad,Rural,Rejected
+191,LI6666,Female,No,Not Graduate,2,Yes,28642,30562,32975,120,Bad,Urban,Approved
+192,LI7746,Female,Yes,Graduate,2,No,47854,22079,65995,60,Bad,Urban,Approved
+193,LI7717,Male,No,Not Graduate,1,No,12593,11909,68041,60,Bad,Urban,Rejected
+194,LI5955,Female,Yes,Not Graduate,3,No,38449,22247,74967,360,Bad,Urban,Approved
+195,LI6086,Male,Yes,Not Graduate,1,Yes,29494,17533,37145,360,Bad,Rural,Approved
+196,LI1856,Female,Yes,Graduate,1,No,10262,20428,30016,36,Bad,Urban,Rejected
+197,LI3625,Male,Yes,Not Graduate,2,No,45024,11186,33354,36,Good,Rural,Approved
+198,LI9766,Male,No,Graduate,2,Yes,21302,35746,68492,240,Bad,Urban,Rejected
+199,LI8177,Male,Yes,Not Graduate,3,No,31356,29883,43942,60,Bad,Rural,Approved
+200,LI9860,Male,Yes,Graduate,1,Yes,11800,29020,50119,24,Good,Rural,Rejected
+201,LI2485,Male,No,Not Graduate,1,No,14499,18972,64912,24,Bad,Rural,Rejected
+202,LI2614,Female,Yes,Not Graduate,2,Yes,41289,33012,36152,36,Good,Urban,Approved
+203,LI6916,Female,No,Not Graduate,1,Yes,27304,12729,25662,240,Good,Urban,Approved
+204,LI9343,Female,Yes,Graduate,3,Yes,12546,21965,56071,120,Bad,Urban,Approved
+205,LI7999,Male,Yes,Not Graduate,2,No,33150,37704,72876,24,Bad,Rural,Rejected
+206,LI8274,Female,Yes,Not Graduate,1,Yes,13802,39430,26954,36,Bad,Urban,Rejected
+207,LI7331,Female,No,Graduate,1,Yes,41915,25007,48275,24,Good,Urban,Approved
+208,LI5930,Female,Yes,Graduate,1,No,44585,24185,61424,60,Good,Rural,Rejected
+209,LI3717,Female,No,Not Graduate,1,No,19306,19110,32969,36,Bad,Urban,Approved
+210,LI6918,Male,Yes,Not Graduate,2,Yes,41682,11556,44574,360,Good,Urban,Rejected
+211,LI1151,Female,No,Not Graduate,1,Yes,23758,22507,65422,240,Good,Rural,Approved
+212,LI4360,Male,No,Not Graduate,3,Yes,14679,35128,60615,24,Bad,Rural,Approved
+213,LI8711,Female,Yes,Graduate,3,Yes,24646,33243,39926,240,Bad,Rural,Rejected
+214,LI5866,Female,Yes,Graduate,2,No,30458,37172,60630,60,Bad,Rural,Approved
+215,LI8645,Male,Yes,Graduate,1,Yes,36889,24778,73056,12,Good,Urban,Rejected
+216,LI8688,Female,No,Graduate,2,Yes,37991,26915,70840,12,Bad,Rural,Rejected
+217,LI7021,Male,No,Graduate,3,Yes,42809,28040,59288,24,Good,Urban,Rejected
+218,LI6726,Male,No,Graduate,3,No,21407,23284,40684,360,Bad,Rural,Approved
+219,LI8793,Male,No,Graduate,3,Yes,36557,37365,29273,360,Bad,Rural,Approved
+220,LI3916,Female,No,Graduate,2,Yes,37327,10461,27840,240,Bad,Urban,Rejected
+221,LI7868,Female,Yes,Graduate,3,Yes,31609,29401,41778,120,Bad,Rural,Approved
+222,LI7373,Male,Yes,Graduate,1,No,32576,19061,37153,240,Bad,Rural,Rejected
+223,LI1229,Male,No,Graduate,1,Yes,29038,27916,68728,36,Bad,Rural,Approved
+224,LI5342,Female,Yes,Not Graduate,3,Yes,25634,10688,41767,360,Bad,Urban,Approved
+225,LI3388,Female,No,Not Graduate,3,No,16209,39380,32292,24,Bad,Urban,Approved
+226,LI8484,Female,No,Not Graduate,1,Yes,18230,30414,36450,240,Bad,Rural,Approved
+227,LI8392,Female,No,Not Graduate,1,Yes,13474,11471,51049,60,Good,Rural,Approved
+228,LI1438,Male,Yes,Not Graduate,1,Yes,25919,34120,46870,60,Good,Urban,Rejected
+229,LI4412,Female,No,Graduate,2,No,33685,34228,46204,12,Good,Urban,Rejected
+230,LI4488,Male,Yes,Not Graduate,1,No,33400,31766,62897,36,Good,Rural,Rejected
+231,LI5432,Female,No,Not Graduate,2,Yes,29970,15506,28940,360,Good,Rural,Rejected
+232,LI2478,Female,Yes,Graduate,3,Yes,14521,12978,70047,240,Bad,Rural,Approved
+233,LI7945,Female,Yes,Graduate,1,No,29920,19781,64282,36,Good,Rural,Rejected
+234,LI6366,Male,Yes,Graduate,3,Yes,48410,11128,64938,240,Good,Urban,Approved
+235,LI1673,Female,Yes,Graduate,1,Yes,19861,22434,54127,240,Bad,Urban,Approved
+236,LI8748,Male,No,Graduate,1,No,48181,26544,71751,360,Good,Urban,Rejected
+237,LI9288,Female,Yes,Graduate,2,Yes,36480,22494,73504,120,Bad,Rural,Approved
+238,LI5499,Female,No,Graduate,3,No,26417,33272,41470,120,Good,Urban,Rejected
+239,LI2772,Male,No,Graduate,1,No,28679,37689,36666,120,Bad,Urban,Approved
+240,LI9484,Female,Yes,Graduate,1,No,49698,32945,46463,120,Good,Urban,Approved
+241,LI9986,Male,Yes,Graduate,1,No,48537,25195,39362,60,Bad,Rural,Approved
+242,LI3328,Female,No,Graduate,3,Yes,20556,26672,54552,120,Good,Rural,Approved
+243,LI4076,Male,Yes,Graduate,1,Yes,49748,12380,69632,240,Good,Rural,Approved
+244,LI1043,Male,No,Graduate,1,Yes,36312,29534,65651,60,Good,Urban,Approved
+245,LI7587,Male,Yes,Not Graduate,2,No,48157,15983,53696,24,Bad,Rural,Approved
+246,LI3158,Female,Yes,Not Graduate,2,Yes,29050,38118,30581,36,Bad,Urban,Rejected
+247,LI1552,Female,No,Not Graduate,1,No,40113,28784,48624,36,Good,Urban,Rejected
+248,LI1177,Female,Yes,Not Graduate,2,Yes,40629,31382,68246,24,Bad,Urban,Approved
+249,LI2864,Male,Yes,Graduate,1,Yes,14467,16866,38494,240,Bad,Rural,Approved
+250,LI7407,Male,Yes,Graduate,2,Yes,16460,28158,26811,60,Good,Urban,Approved
+251,LI6544,Male,Yes,Not Graduate,3,No,30564,29750,59232,36,Good,Urban,Rejected
+252,LI3868,Female,Yes,Graduate,2,No,23873,14548,38838,240,Good,Rural,Approved
+253,LI3082,Male,Yes,Graduate,1,No,12834,34273,65690,60,Good,Urban,Approved
+254,LI3604,Male,Yes,Not Graduate,1,No,35752,23817,49458,120,Bad,Rural,Approved
+255,LI5438,Male,Yes,Not Graduate,1,Yes,22885,17743,66403,24,Bad,Rural,Rejected
+256,LI8639,Female,No,Graduate,1,Yes,30783,33363,54110,12,Good,Urban,Approved
+257,LI1511,Male,Yes,Graduate,2,No,15832,21564,32669,240,Good,Urban,Rejected
+258,LI6511,Female,No,Not Graduate,3,Yes,19586,38312,50376,60,Good,Rural,Rejected
+259,LI3749,Female,No,Not Graduate,1,No,47194,23215,74760,240,Bad,Urban,Approved
+260,LI2692,Female,Yes,Not Graduate,1,Yes,18640,34125,39824,360,Bad,Urban,Approved
+261,LI9045,Female,No,Graduate,1,No,42562,38484,35133,360,Bad,Urban,Rejected
+262,LI4473,Female,No,Not Graduate,3,Yes,31682,13072,47421,12,Good,Rural,Approved
+263,LI1984,Male,Yes,Graduate,1,No,30109,15459,62537,36,Good,Rural,Approved
+264,LI7359,Female,No,Graduate,2,Yes,37599,37829,33134,36,Good,Rural,Approved
+265,LI4634,Male,No,Not Graduate,2,Yes,20386,12291,66608,360,Bad,Rural,Approved
+266,LI7165,Female,Yes,Graduate,3,No,42046,34453,40810,120,Good,Urban,Rejected
+267,LI5582,Female,Yes,Graduate,1,No,21514,15798,66017,36,Bad,Urban,Rejected
+268,LI6737,Female,Yes,Not Graduate,2,Yes,26042,32402,28649,240,Good,Rural,Rejected
+269,LI7008,Male,Yes,Not Graduate,3,Yes,48071,20222,34442,12,Good,Rural,Approved
+270,LI6252,Female,Yes,Graduate,1,Yes,43296,26975,31795,12,Bad,Rural,Rejected
+271,LI9898,Female,No,Not Graduate,1,Yes,42829,31348,38818,36,Good,Urban,Rejected
+272,LI6256,Male,Yes,Graduate,3,Yes,23555,29577,62789,12,Bad,Rural,Approved
+273,LI2853,Female,Yes,Not Graduate,2,Yes,22127,17081,54252,60,Bad,Rural,Rejected
+274,LI7616,Female,No,Not Graduate,1,Yes,48597,24676,32687,360,Bad,Urban,Rejected
+275,LI1477,Male,Yes,Not Graduate,1,No,26567,14092,52770,60,Good,Rural,Rejected
+276,LI4540,Male,No,Graduate,1,Yes,46490,33031,39396,120,Good,Rural,Rejected
+277,LI8533,Male,Yes,Graduate,1,Yes,46411,16854,59001,360,Good,Rural,Approved
+278,LI4492,Male,No,Not Graduate,1,No,18072,31790,55297,240,Bad,Urban,Rejected
+279,LI7361,Male,Yes,Graduate,2,No,44133,30444,30025,12,Bad,Urban,Rejected
+280,LI2575,Female,No,Graduate,3,No,27796,19789,31364,240,Good,Urban,Approved
+281,LI9534,Female,No,Not Graduate,3,Yes,47234,36840,62941,360,Bad,Urban,Rejected
+282,LI8904,Male,No,Graduate,3,No,28009,38372,26215,120,Bad,Rural,Rejected
+283,LI4707,Female,No,Not Graduate,3,No,17225,35215,27035,120,Good,Urban,Rejected
+284,LI3886,Male,Yes,Graduate,3,Yes,16017,10924,63293,360,Bad,Rural,Rejected
+285,LI2216,Male,Yes,Not Graduate,2,No,33227,26382,52413,120,Good,Urban,Rejected
+286,LI3460,Male,Yes,Not Graduate,2,Yes,32471,26607,37844,360,Bad,Rural,Approved
+287,LI2048,Male,Yes,Graduate,1,No,18761,21740,40860,12,Bad,Urban,Approved
+288,LI9125,Male,Yes,Graduate,1,Yes,40236,30154,41467,24,Bad,Urban,Approved
+289,LI5436,Male,Yes,Graduate,1,Yes,19520,34821,70854,360,Bad,Urban,Approved
+290,LI5325,Female,Yes,Not Graduate,3,Yes,17798,16878,53227,60,Bad,Urban,Approved
+291,LI9285,Female,Yes,Graduate,3,Yes,26972,18707,52265,120,Good,Urban,Rejected
+292,LI2522,Female,No,Not Graduate,1,Yes,16403,34524,69779,12,Good,Rural,Rejected
+293,LI5762,Male,No,Graduate,3,Yes,30150,10982,69113,60,Good,Rural,Approved
+294,LI2182,Female,Yes,Graduate,2,No,48131,24590,42698,120,Good,Urban,Approved
+295,LI8025,Male,No,Not Graduate,1,No,13301,10201,53633,360,Good,Urban,Rejected
+296,LI7107,Female,Yes,Graduate,1,Yes,15784,38845,49654,24,Good,Urban,Approved
+297,LI5243,Male,Yes,Graduate,1,No,29239,21651,44601,240,Bad,Rural,Approved
+298,LI6515,Female,Yes,Graduate,1,Yes,48130,25373,25089,60,Bad,Rural,Approved
+299,LI5433,Male,Yes,Not Graduate,1,No,34903,37391,29047,120,Bad,Urban,Rejected
+300,LI4070,Female,No,Not Graduate,2,Yes,21436,22912,45244,240,Bad,Rural,Approved
+301,LI1856,Male,No,Graduate,1,No,43767,36143,39961,360,Bad,Urban,Rejected
+302,LI4335,Female,Yes,Not Graduate,1,Yes,46904,27017,72898,120,Bad,Urban,Approved
+303,LI5608,Male,No,Not Graduate,2,Yes,49935,20152,25168,36,Bad,Urban,Rejected
+304,LI5704,Female,Yes,Graduate,1,Yes,18566,11913,35455,36,Bad,Urban,Approved
+305,LI8928,Male,No,Not Graduate,3,Yes,49571,30270,52476,120,Bad,Rural,Approved
+306,LI7270,Female,Yes,Not Graduate,3,No,32814,33297,33387,120,Bad,Urban,Approved
+307,LI3976,Female,Yes,Graduate,1,Yes,33060,20933,37285,360,Good,Rural,Rejected
+308,LI9645,Male,No,Graduate,2,No,38574,25626,68428,24,Bad,Urban,Approved
+309,LI7972,Female,Yes,Not Graduate,3,No,37775,34584,30908,120,Bad,Rural,Rejected
+310,LI5628,Male,No,Not Graduate,1,Yes,34624,20494,39561,60,Good,Rural,Rejected
+311,LI4849,Male,No,Graduate,1,No,15949,12208,62658,120,Good,Urban,Approved
+312,LI3530,Female,No,Not Graduate,3,No,18889,39253,62629,24,Bad,Rural,Approved
+313,LI8013,Male,No,Not Graduate,1,Yes,15274,32933,39600,120,Bad,Urban,Approved
+314,LI7266,Female,No,Not Graduate,2,Yes,26186,39352,68808,120,Good,Rural,Rejected
+315,LI9061,Male,No,Not Graduate,3,No,30127,13314,36321,24,Bad,Urban,Approved
+316,LI9001,Male,Yes,Not Graduate,2,No,28396,21068,71339,120,Bad,Urban,Approved
+317,LI4023,Female,Yes,Graduate,2,No,37885,32795,36715,24,Bad,Rural,Approved
+318,LI5171,Female,Yes,Graduate,1,Yes,23082,31841,29522,120,Good,Rural,Approved
+319,LI8020,Male,No,Graduate,2,No,31185,20781,25033,240,Bad,Rural,Rejected
+320,LI4531,Male,No,Not Graduate,2,Yes,45836,13770,30534,240,Good,Urban,Approved
+321,LI7966,Male,No,Not Graduate,3,No,40911,21412,33364,240,Good,Rural,Rejected
+322,LI2724,Male,No,Graduate,2,Yes,11453,17942,64700,60,Good,Rural,Rejected
+323,LI1194,Male,No,Not Graduate,3,No,15176,20165,34961,12,Bad,Urban,Rejected
+324,LI9323,Male,Yes,Not Graduate,2,No,24967,36777,50031,240,Bad,Urban,Approved
+325,LI9114,Male,No,Not Graduate,2,Yes,21959,20810,53008,120,Bad,Rural,Approved
+326,LI3809,Male,Yes,Not Graduate,2,No,16508,15371,66003,12,Good,Rural,Approved
+327,LI8903,Female,Yes,Not Graduate,2,Yes,30401,13544,61116,12,Bad,Urban,Rejected
+328,LI7676,Female,No,Graduate,3,No,19545,31472,55953,120,Good,Rural,Approved
+329,LI3778,Male,Yes,Not Graduate,1,No,24206,21059,30426,36,Bad,Rural,Approved
+330,LI4183,Female,No,Graduate,3,No,47354,20344,45933,360,Good,Urban,Rejected
+331,LI4442,Female,No,Not Graduate,1,Yes,30922,13535,25060,12,Bad,Urban,Approved
+332,LI1956,Female,No,Graduate,3,Yes,43888,28026,66933,12,Good,Rural,Approved
+333,LI4579,Male,Yes,Graduate,2,Yes,43807,34632,62247,60,Bad,Urban,Approved
+334,LI3394,Female,No,Graduate,2,No,15559,32958,53847,360,Bad,Rural,Approved
+335,LI9944,Female,Yes,Graduate,1,No,23175,24114,59710,12,Bad,Rural,Rejected
+336,LI9650,Female,Yes,Not Graduate,3,No,22913,30308,57027,24,Good,Urban,Rejected
+337,LI2560,Male,Yes,Not Graduate,3,No,12136,23929,59439,60,Good,Urban,Approved
+338,LI9729,Male,No,Not Graduate,3,No,26116,15117,52114,360,Bad,Urban,Rejected
+339,LI8576,Male,No,Graduate,1,Yes,44490,33338,69629,360,Bad,Rural,Rejected
+340,LI1561,Female,No,Graduate,1,Yes,21920,26727,39663,120,Good,Urban,Rejected
+341,LI7349,Female,Yes,Not Graduate,2,Yes,13683,30496,35924,12,Bad,Rural,Approved
+342,LI5302,Female,Yes,Not Graduate,1,No,37060,34936,42368,60,Bad,Rural,Rejected
+343,LI7212,Female,No,Not Graduate,2,Yes,37936,29000,56279,240,Good,Rural,Approved
+344,LI3566,Female,Yes,Not Graduate,1,Yes,47637,17239,28683,120,Good,Urban,Approved
+345,LI7394,Female,No,Graduate,1,Yes,46247,11000,44168,60,Bad,Urban,Approved
+346,LI2902,Male,Yes,Not Graduate,1,No,35492,14688,26763,12,Good,Urban,Rejected
+347,LI3123,Male,Yes,Graduate,1,No,22543,18521,30774,12,Good,Urban,Approved
+348,LI9278,Female,Yes,Not Graduate,1,No,42209,13016,49195,60,Bad,Rural,Rejected
+349,LI9119,Female,No,Graduate,2,No,43075,34877,42740,360,Good,Urban,Approved
+350,LI5635,Male,No,Graduate,3,No,39089,33729,57294,12,Good,Urban,Approved
+351,LI4320,Female,Yes,Not Graduate,2,No,48409,18212,67526,36,Good,Urban,Rejected
+352,LI5966,Male,No,Not Graduate,2,Yes,36574,28059,70355,360,Bad,Rural,Approved
+353,LI2953,Male,No,Not Graduate,1,No,10056,13677,67940,12,Bad,Rural,Approved
+354,LI3323,Female,Yes,Graduate,2,No,35559,10136,29261,120,Good,Urban,Rejected
+355,LI9020,Male,Yes,Not Graduate,1,Yes,21584,19899,64305,12,Bad,Rural,Approved
+356,LI7725,Female,No,Graduate,3,No,30024,20991,51270,60,Bad,Urban,Rejected
+357,LI8878,Male,Yes,Not Graduate,3,Yes,41680,18382,54447,240,Bad,Urban,Rejected
+358,LI6503,Male,Yes,Graduate,1,Yes,49381,18128,30428,60,Good,Urban,Rejected
+359,LI3046,Female,Yes,Graduate,1,No,36790,18341,67601,12,Bad,Rural,Approved
+360,LI9583,Female,Yes,Not Graduate,1,Yes,10464,31233,28833,36,Good,Rural,Rejected
+361,LI8447,Female,Yes,Not Graduate,1,Yes,47348,24452,28135,60,Bad,Urban,Rejected
+362,LI9362,Female,Yes,Not Graduate,2,No,19162,36343,53846,240,Good,Urban,Approved
+363,LI4424,Male,Yes,Not Graduate,2,No,10921,25809,39817,60,Bad,Rural,Approved
+364,LI6026,Female,No,Not Graduate,1,Yes,34372,29591,50477,12,Good,Urban,Rejected
+365,LI4364,Male,Yes,Graduate,3,No,33094,36269,73679,60,Good,Urban,Rejected
+366,LI6669,Female,No,Not Graduate,2,No,40491,20646,54554,360,Good,Rural,Rejected
+367,LI8218,Male,Yes,Graduate,2,Yes,19014,35202,49057,12,Bad,Rural,Rejected
+368,LI6038,Female,Yes,Graduate,3,Yes,22660,33321,68976,120,Bad,Urban,Approved
+369,LI5385,Female,No,Graduate,1,Yes,34341,34593,32241,36,Good,Urban,Approved
+370,LI6471,Male,Yes,Graduate,1,No,28731,26765,45845,360,Good,Urban,Rejected
+371,LI4456,Female,No,Not Graduate,1,No,33801,18033,28019,12,Good,Rural,Approved
+372,LI6729,Female,Yes,Graduate,3,Yes,39471,32967,55722,24,Bad,Rural,Approved
+373,LI1622,Male,Yes,Graduate,3,No,10174,28078,65240,60,Good,Rural,Rejected
+374,LI9077,Male,Yes,Graduate,2,Yes,33473,19118,35008,120,Good,Urban,Approved
+375,LI3913,Male,No,Not Graduate,2,No,27535,10606,62211,12,Good,Urban,Rejected
+376,LI4309,Female,No,Not Graduate,3,Yes,22170,37769,50515,120,Bad,Rural,Rejected
+377,LI7883,Female,No,Not Graduate,2,No,27549,31644,52235,240,Bad,Rural,Approved
+378,LI8994,Male,Yes,Graduate,1,No,39402,28960,51451,240,Good,Rural,Rejected
+379,LI2372,Female,No,Not Graduate,1,No,41249,14260,66046,60,Bad,Urban,Approved
+380,LI7488,Female,No,Not Graduate,3,Yes,12762,27254,53261,36,Good,Urban,Approved
+381,LI9973,Female,Yes,Graduate,2,Yes,24021,30653,52858,12,Bad,Urban,Rejected
+382,LI1844,Female,Yes,Not Graduate,1,Yes,23826,18867,52810,240,Bad,Urban,Approved
+383,LI2568,Female,No,Graduate,1,Yes,13692,16420,68603,36,Good,Rural,Rejected
+384,LI1390,Female,Yes,Graduate,3,Yes,46440,26565,42873,360,Bad,Urban,Rejected
+385,LI9166,Female,Yes,Not Graduate,3,Yes,47326,24654,60479,360,Good,Urban,Rejected
+386,LI3261,Female,No,Not Graduate,1,No,40342,38006,62847,60,Bad,Urban,Approved
+387,LI5187,Male,No,Graduate,1,Yes,34703,25504,62101,360,Good,Urban,Approved
+388,LI5450,Male,No,Graduate,2,Yes,34373,15897,39499,240,Good,Urban,Rejected
+389,LI8566,Female,No,Not Graduate,3,No,27449,37086,70049,24,Good,Urban,Approved
+390,LI3353,Female,Yes,Graduate,1,No,42441,10527,30770,120,Bad,Rural,Rejected
+391,LI2845,Female,Yes,Not Graduate,3,Yes,29110,29906,37315,36,Bad,Urban,Approved
+392,LI5684,Male,Yes,Not Graduate,3,Yes,14975,13024,52806,360,Bad,Urban,Rejected
+393,LI8292,Female,Yes,Graduate,3,No,29066,13756,35043,12,Bad,Rural,Rejected
+394,LI5312,Male,No,Not Graduate,2,No,44600,30110,61693,12,Bad,Rural,Approved
+395,LI3145,Male,Yes,Graduate,2,Yes,14454,25332,26219,12,Good,Urban,Approved
+396,LI4108,Male,Yes,Graduate,2,Yes,17315,16611,50303,120,Good,Rural,Rejected
+397,LI3426,Male,No,Not Graduate,2,No,15339,25849,41853,120,Good,Urban,Approved
+398,LI8791,Female,No,Graduate,1,No,32783,35257,58202,60,Good,Rural,Approved
+399,LI7030,Female,Yes,Not Graduate,2,No,22879,29101,53526,24,Good,Urban,Rejected
+400,LI9286,Male,No,Graduate,3,Yes,42483,17481,70193,36,Bad,Urban,Rejected
+401,LI4666,Male,Yes,Not Graduate,3,Yes,10452,20800,33627,60,Good,Urban,Rejected
+402,LI2648,Male,No,Not Graduate,2,Yes,29134,18866,26927,36,Bad,Rural,Rejected
+403,LI2941,Female,No,Graduate,1,Yes,36635,24193,69991,36,Bad,Urban,Approved
+404,LI9880,Female,No,Not Graduate,3,No,36964,29085,37966,36,Bad,Rural,Approved
+405,LI5022,Female,Yes,Graduate,2,Yes,49173,12187,39921,12,Good,Rural,Rejected
+406,LI1653,Female,No,Graduate,1,Yes,29734,23883,30087,60,Good,Rural,Rejected
+407,LI1926,Female,Yes,Not Graduate,1,Yes,32468,16401,42352,24,Good,Urban,Approved
+408,LI6824,Female,No,Not Graduate,3,Yes,17917,21886,57487,360,Bad,Rural,Rejected
+409,LI6428,Male,No,Not Graduate,3,Yes,10325,17545,28123,360,Good,Rural,Approved
+410,LI4629,Male,No,Not Graduate,3,No,34160,10962,70099,24,Good,Urban,Rejected
+411,LI8294,Male,Yes,Not Graduate,3,No,45924,22069,48223,12,Good,Rural,Rejected
+412,LI9507,Male,No,Not Graduate,2,Yes,21126,35542,71277,12,Bad,Rural,Rejected
+413,LI1893,Female,Yes,Graduate,3,Yes,32854,34967,45274,36,Bad,Urban,Rejected
+414,LI5821,Female,No,Not Graduate,3,No,41634,29479,57596,360,Bad,Urban,Approved
+415,LI9463,Male,No,Graduate,1,Yes,18896,37412,38710,120,Good,Urban,Approved
+416,LI5039,Female,Yes,Graduate,2,Yes,37796,31341,48407,360,Bad,Urban,Approved
+417,LI9499,Female,Yes,Not Graduate,3,No,27152,11779,33104,360,Good,Urban,Rejected
+418,LI7260,Female,No,Not Graduate,1,Yes,32997,37723,40806,36,Bad,Urban,Rejected
+419,LI1435,Male,No,Not Graduate,2,No,28562,12680,73426,360,Good,Rural,Rejected
+420,LI4346,Female,Yes,Not Graduate,1,No,18615,30134,35356,24,Good,Rural,Rejected
+421,LI6726,Female,Yes,Not Graduate,3,Yes,23235,27034,73842,12,Good,Rural,Rejected
+422,LI3982,Female,No,Not Graduate,1,Yes,35586,24777,34404,36,Good,Urban,Approved
+423,LI2429,Female,Yes,Graduate,1,No,14725,30593,25146,24,Bad,Rural,Rejected
+424,LI4251,Male,No,Graduate,2,Yes,27284,18510,58451,36,Bad,Urban,Approved
+425,LI4396,Female,No,Graduate,1,No,49425,22045,49000,12,Bad,Urban,Approved
+426,LI5649,Male,No,Not Graduate,1,Yes,37060,24390,32267,240,Good,Urban,Rejected
+427,LI6422,Male,No,Not Graduate,1,Yes,27629,11908,72708,360,Bad,Urban,Approved
+428,LI2040,Male,Yes,Graduate,2,Yes,45552,21634,47179,24,Bad,Rural,Approved
+429,LI8251,Male,No,Not Graduate,2,Yes,22578,36195,68498,12,Good,Rural,Approved
+430,LI8497,Male,No,Not Graduate,2,No,28296,17330,33679,240,Bad,Rural,Rejected
+431,LI5512,Female,Yes,Not Graduate,2,No,37472,38646,42446,24,Bad,Rural,Approved
+432,LI5044,Male,No,Not Graduate,3,Yes,44138,34148,63346,120,Good,Rural,Approved
+433,LI8724,Male,No,Not Graduate,3,No,29454,12678,70299,24,Bad,Rural,Approved
+434,LI7039,Female,Yes,Not Graduate,1,Yes,41694,19645,70109,120,Bad,Urban,Approved
+435,LI2592,Female,No,Graduate,3,Yes,27754,36782,68256,12,Good,Rural,Approved
+436,LI3971,Female,No,Graduate,1,No,35288,20102,52245,60,Bad,Urban,Rejected
+437,LI1059,Female,No,Not Graduate,2,Yes,13769,18730,42854,360,Good,Urban,Rejected
+438,LI7855,Female,Yes,Graduate,3,Yes,24460,16760,41783,24,Good,Urban,Rejected
+439,LI7210,Male,Yes,Graduate,1,Yes,41171,19756,61478,240,Good,Rural,Rejected
+440,LI7433,Male,No,Graduate,1,No,13027,38918,40416,24,Bad,Rural,Rejected
+441,LI8710,Female,Yes,Not Graduate,3,No,44857,31327,26363,60,Bad,Urban,Approved
+442,LI8064,Male,No,Not Graduate,1,No,43724,15738,71042,60,Bad,Rural,Rejected
+443,LI2707,Female,Yes,Graduate,3,Yes,33706,36635,59589,360,Bad,Rural,Approved
+444,LI5701,Female,No,Graduate,2,No,44201,21963,35353,24,Bad,Rural,Approved
+445,LI6836,Male,Yes,Not Graduate,3,No,37570,30591,51911,36,Bad,Rural,Rejected
+446,LI2869,Female,Yes,Graduate,2,Yes,30040,28472,61478,24,Good,Urban,Approved
+447,LI6473,Female,Yes,Graduate,2,No,24028,23555,74077,12,Good,Rural,Approved
+448,LI6211,Male,Yes,Not Graduate,3,Yes,37159,12080,56739,24,Bad,Rural,Approved
+449,LI7201,Male,Yes,Not Graduate,3,No,17654,33842,26871,12,Good,Urban,Rejected
+450,LI7893,Female,Yes,Not Graduate,1,Yes,46467,37856,60862,12,Bad,Urban,Approved
+451,LI2376,Male,No,Graduate,1,Yes,25820,21522,70011,60,Bad,Urban,Approved
+452,LI8791,Female,Yes,Not Graduate,3,Yes,25920,28135,62920,12,Good,Rural,Approved
+453,LI4500,Female,No,Not Graduate,2,Yes,42610,12632,62532,360,Good,Rural,Rejected
+454,LI5350,Male,No,Graduate,2,Yes,30971,20167,51023,240,Bad,Urban,Rejected
+455,LI4564,Male,No,Not Graduate,3,Yes,16062,35529,51616,60,Good,Rural,Rejected
+456,LI7672,Female,No,Graduate,3,Yes,28635,11436,59609,360,Good,Rural,Rejected
+457,LI3859,Male,No,Graduate,2,Yes,42465,19949,48049,36,Good,Rural,Rejected
+458,LI6949,Female,Yes,Graduate,1,No,49706,11302,48599,12,Bad,Urban,Rejected
+459,LI9951,Female,No,Not Graduate,1,No,34198,14375,35329,240,Bad,Urban,Rejected
+460,LI7885,Female,No,Graduate,2,No,17985,15119,40945,12,Good,Rural,Approved
+461,LI1176,Female,Yes,Not Graduate,1,No,39199,35020,58233,24,Good,Rural,Approved
+462,LI7861,Female,No,Graduate,2,No,13225,11266,52309,120,Bad,Urban,Approved
+463,LI2201,Male,Yes,Graduate,1,No,28843,38733,44959,36,Bad,Rural,Approved
+464,LI6997,Male,Yes,Graduate,3,No,49699,10747,48622,120,Good,Urban,Approved
+465,LI3399,Male,Yes,Graduate,3,No,43264,25213,60198,120,Good,Urban,Approved
+466,LI9657,Male,Yes,Graduate,1,Yes,26325,16872,68955,120,Good,Rural,Rejected
+467,LI4176,Male,Yes,Graduate,1,Yes,12360,33407,32213,24,Good,Urban,Rejected
+468,LI7998,Female,No,Graduate,1,Yes,12676,12552,71600,36,Bad,Rural,Approved
+469,LI2384,Male,No,Not Graduate,3,Yes,39810,17391,58232,120,Good,Rural,Rejected
+470,LI5582,Male,No,Graduate,3,No,32430,15462,44918,60,Bad,Urban,Rejected
+471,LI9463,Female,Yes,Not Graduate,3,No,31031,35792,25133,240,Bad,Rural,Approved
+472,LI4683,Female,No,Graduate,3,Yes,21618,15211,38085,240,Good,Rural,Rejected
+473,LI1915,Female,No,Graduate,1,No,19467,30746,71620,60,Bad,Urban,Approved
+474,LI2086,Male,No,Not Graduate,1,No,45469,27011,64007,360,Good,Rural,Approved
+475,LI3833,Male,No,Graduate,2,No,40144,38246,41917,240,Good,Rural,Rejected
+476,LI1625,Female,No,Not Graduate,2,Yes,28535,25796,67399,36,Bad,Urban,Approved
+477,LI8565,Female,No,Not Graduate,1,No,12739,32726,56977,24,Good,Urban,Approved
+478,LI1996,Male,No,Graduate,2,Yes,17473,36481,68338,12,Bad,Rural,Approved
+479,LI6087,Female,Yes,Not Graduate,3,Yes,24321,24896,37122,240,Good,Urban,Rejected
+480,LI4818,Male,Yes,Graduate,1,Yes,29928,27882,70276,24,Bad,Rural,Rejected
+481,LI1825,Male,No,Graduate,1,Yes,43139,14534,70822,120,Bad,Rural,Approved
+482,LI8905,Male,Yes,Graduate,3,No,30612,39550,50979,24,Bad,Rural,Rejected
+483,LI5205,Male,No,Graduate,3,No,47642,38976,60951,24,Bad,Rural,Approved
+484,LI6680,Male,No,Not Graduate,3,No,34614,23477,57353,240,Bad,Rural,Rejected
+485,LI9397,Male,Yes,Graduate,2,Yes,35266,24616,33020,240,Bad,Rural,Rejected
+486,LI3132,Female,No,Not Graduate,2,No,49453,33171,45594,12,Good,Rural,Approved
+487,LI9296,Male,Yes,Not Graduate,1,No,31694,38986,71824,24,Good,Rural,Approved
+488,LI9842,Female,Yes,Not Graduate,1,Yes,48324,28031,52720,12,Good,Urban,Approved
+489,LI7045,Male,No,Not Graduate,3,Yes,15423,27855,32104,60,Good,Rural,Approved
+490,LI4558,Male,Yes,Graduate,3,Yes,47687,22397,33863,12,Good,Rural,Rejected
+491,LI5719,Male,No,Not Graduate,1,Yes,24937,14659,34599,120,Good,Urban,Rejected
+492,LI3637,Male,Yes,Not Graduate,1,No,10570,38065,43827,24,Bad,Rural,Rejected
+493,LI7725,Female,No,Not Graduate,3,No,35165,37605,62990,240,Good,Rural,Rejected
+494,LI5200,Male,No,Graduate,1,No,36311,13555,31393,240,Bad,Rural,Rejected
+495,LI1962,Female,Yes,Not Graduate,2,No,15014,12866,60736,240,Bad,Rural,Approved
+496,LI9368,Female,No,Graduate,1,Yes,22173,33166,57225,120,Good,Rural,Rejected
+497,LI8126,Male,Yes,Not Graduate,1,Yes,20539,13820,68662,36,Good,Urban,Approved
+498,LI8578,Male,No,Graduate,2,No,44745,25140,66061,360,Bad,Urban,Rejected
+499,LI3725,Male,Yes,Graduate,2,No,13767,35062,43153,12,Bad,Urban,Approved
+500,LI6782,Male,Yes,Not Graduate,3,Yes,22633,21007,66815,360,Bad,Urban,Approved
+501,LI1629,Female,No,Graduate,1,No,17071,12128,60298,240,Bad,Rural,Rejected
+502,LI9788,Male,Yes,Not Graduate,1,Yes,41317,20291,57199,120,Bad,Urban,Approved
+503,LI1343,Male,Yes,Graduate,3,Yes,40096,15703,49338,360,Good,Rural,Rejected
+504,LI9150,Male,No,Not Graduate,2,Yes,16280,25841,69430,240,Bad,Urban,Approved
+505,LI4313,Male,No,Not Graduate,3,No,36517,18548,39524,24,Bad,Rural,Rejected
+506,LI8704,Male,No,Not Graduate,3,No,39364,31129,36211,12,Bad,Rural,Approved
+507,LI3905,Male,Yes,Graduate,3,Yes,19153,12301,59878,36,Good,Urban,Approved
+508,LI6393,Female,Yes,Not Graduate,3,Yes,38920,10094,46952,240,Good,Rural,Rejected
+509,LI8018,Female,Yes,Graduate,1,Yes,27902,27858,61468,36,Bad,Urban,Rejected
+510,LI2925,Female,No,Not Graduate,2,No,21648,33433,69815,120,Bad,Urban,Rejected
+511,LI9486,Female,Yes,Not Graduate,3,Yes,32224,11074,68153,360,Bad,Rural,Approved
+512,LI9829,Female,No,Not Graduate,1,Yes,32193,28101,54423,60,Bad,Rural,Rejected
+513,LI3972,Male,No,Graduate,3,No,23534,37083,50799,36,Bad,Urban,Approved
+514,LI8135,Male,Yes,Not Graduate,2,Yes,31327,32000,59807,60,Bad,Urban,Approved
+515,LI3530,Male,Yes,Not Graduate,3,Yes,27185,22401,59898,360,Good,Urban,Rejected
+516,LI6634,Female,Yes,Graduate,3,No,29149,22929,54460,36,Bad,Rural,Rejected
+517,LI3622,Male,Yes,Graduate,2,No,24506,13540,56588,240,Bad,Rural,Approved
+518,LI5941,Female,Yes,Graduate,2,No,37148,16127,68356,120,Good,Urban,Rejected
+519,LI1538,Female,No,Graduate,3,No,29726,15142,74214,12,Bad,Urban,Approved
+520,LI1299,Female,No,Not Graduate,3,Yes,45187,27413,64965,36,Bad,Urban,Approved
+521,LI4520,Female,Yes,Graduate,3,No,39930,20992,66201,60,Good,Rural,Rejected
+522,LI7996,Male,No,Not Graduate,3,No,46398,25179,53870,360,Bad,Urban,Approved
+523,LI7019,Male,No,Graduate,3,Yes,21341,32561,67420,120,Bad,Rural,Rejected
+524,LI3336,Female,Yes,Not Graduate,3,No,15861,30982,36179,60,Bad,Rural,Rejected
+525,LI9597,Male,No,Not Graduate,3,Yes,37066,15811,44984,360,Bad,Urban,Approved
+526,LI1584,Male,No,Graduate,1,No,43843,26276,38691,36,Good,Rural,Rejected
+527,LI8413,Female,No,Graduate,3,Yes,25550,15388,50426,12,Bad,Urban,Approved
+528,LI7046,Female,No,Not Graduate,1,No,11294,35114,31482,60,Bad,Rural,Approved
+529,LI7045,Female,Yes,Not Graduate,3,No,24987,17183,51768,60,Bad,Urban,Rejected
+530,LI1624,Male,Yes,Not Graduate,3,No,30855,30352,43434,240,Bad,Rural,Rejected
+531,LI2686,Female,No,Not Graduate,1,No,20178,33849,60332,360,Good,Rural,Approved
+532,LI5037,Male,Yes,Not Graduate,1,Yes,30776,32146,37505,240,Good,Urban,Approved
+533,LI1816,Male,No,Not Graduate,1,No,38805,13796,72017,12,Bad,Rural,Approved
+534,LI4257,Male,No,Graduate,1,Yes,16810,23637,43905,360,Good,Urban,Approved
+535,LI4607,Female,No,Not Graduate,2,No,10744,37365,43064,36,Bad,Urban,Approved
+536,LI9254,Male,Yes,Not Graduate,2,Yes,34985,20411,62541,360,Bad,Urban,Rejected
+537,LI4883,Male,No,Graduate,1,Yes,43089,21042,32698,240,Good,Rural,Approved
+538,LI3282,Female,No,Not Graduate,1,No,43697,39764,47879,24,Good,Rural,Rejected
+539,LI5902,Female,No,Graduate,3,No,16883,23558,59334,12,Good,Rural,Approved
+540,LI3543,Male,Yes,Graduate,2,Yes,20598,16161,41656,360,Bad,Rural,Approved
+541,LI2897,Male,No,Not Graduate,2,Yes,18526,12849,33637,120,Good,Urban,Rejected
+542,LI4163,Female,Yes,Not Graduate,2,No,38164,29311,51274,24,Good,Rural,Rejected
+543,LI5874,Female,Yes,Not Graduate,2,Yes,25018,22635,69636,60,Bad,Urban,Approved
+544,LI5632,Male,No,Graduate,2,Yes,13922,39361,52180,60,Bad,Rural,Rejected
+545,LI5836,Female,No,Graduate,1,No,19758,32611,66985,60,Good,Urban,Rejected
+546,LI9461,Female,Yes,Not Graduate,3,No,42293,21565,72447,12,Bad,Urban,Rejected
+547,LI1770,Female,No,Graduate,3,Yes,39261,14728,60845,60,Bad,Rural,Rejected
+548,LI4662,Male,No,Not Graduate,1,No,32938,21923,25158,240,Bad,Rural,Approved
+549,LI3421,Male,Yes,Not Graduate,3,No,18466,26994,52138,240,Bad,Rural,Approved
+550,LI5737,Male,No,Not Graduate,3,No,25108,15383,49050,60,Bad,Rural,Approved
+551,LI2091,Male,Yes,Graduate,2,Yes,42149,19639,31944,24,Good,Urban,Rejected
+552,LI1413,Male,Yes,Not Graduate,1,Yes,12422,18356,49792,24,Good,Rural,Approved
+553,LI3962,Female,No,Graduate,1,Yes,29971,14754,73477,36,Bad,Rural,Approved
+554,LI3251,Male,No,Not Graduate,2,No,34015,10084,50221,360,Bad,Urban,Approved
+555,LI9241,Female,No,Not Graduate,2,Yes,33995,29323,68502,360,Bad,Rural,Rejected
+556,LI6270,Male,Yes,Not Graduate,1,No,47576,39213,63145,24,Bad,Rural,Rejected
+557,LI7061,Male,No,Not Graduate,1,Yes,35113,14133,42714,120,Good,Urban,Approved
+558,LI1554,Male,Yes,Graduate,2,No,27936,35304,36271,24,Bad,Rural,Rejected
+559,LI9620,Male,No,Graduate,1,No,16058,12929,39846,60,Bad,Rural,Rejected
+560,LI9049,Female,Yes,Not Graduate,3,No,27615,34170,34393,12,Bad,Rural,Rejected
+561,LI5337,Female,Yes,Graduate,2,Yes,26197,21207,57660,120,Good,Rural,Rejected
+562,LI4732,Female,Yes,Not Graduate,3,No,48934,38636,55756,12,Bad,Urban,Rejected
+563,LI1680,Female,No,Graduate,1,No,19736,15395,60191,12,Good,Urban,Rejected
+564,LI3252,Female,No,Graduate,1,Yes,21312,32096,65509,36,Good,Urban,Approved
+565,LI2438,Male,No,Graduate,1,Yes,20189,34836,53612,12,Good,Rural,Rejected
+566,LI3054,Male,No,Not Graduate,3,Yes,23899,13279,61716,60,Bad,Urban,Approved
+567,LI9330,Female,No,Graduate,2,No,40936,14159,58411,12,Good,Urban,Approved
+568,LI9696,Female,Yes,Not Graduate,2,No,40465,11251,37323,360,Bad,Urban,Rejected
+569,LI9770,Female,No,Graduate,3,Yes,39012,32545,52946,360,Bad,Urban,Rejected
+570,LI3207,Female,Yes,Not Graduate,1,Yes,42240,29531,52124,60,Bad,Rural,Rejected
+571,LI6633,Female,Yes,Graduate,3,No,23961,20690,57662,360,Good,Rural,Approved
+572,LI7499,Male,Yes,Not Graduate,1,No,33016,36302,26975,12,Good,Rural,Rejected
+573,LI9810,Male,No,Graduate,2,Yes,30818,33817,63388,36,Good,Rural,Approved
+574,LI6493,Female,Yes,Not Graduate,3,Yes,47829,15519,43413,12,Good,Urban,Rejected
+575,LI9750,Male,No,Not Graduate,2,No,49128,36070,33521,60,Good,Rural,Rejected
+576,LI5609,Male,No,Not Graduate,1,Yes,30496,30830,26411,360,Bad,Urban,Approved
+577,LI2521,Female,No,Graduate,2,Yes,39598,28967,72529,24,Bad,Rural,Rejected
+578,LI2413,Female,Yes,Graduate,3,Yes,38378,37216,57362,36,Bad,Urban,Approved
+579,LI4390,Female,No,Graduate,1,Yes,12707,24457,30243,12,Good,Rural,Approved
+580,LI2387,Female,No,Not Graduate,3,No,22595,31407,73580,360,Good,Rural,Approved
+581,LI4772,Female,Yes,Not Graduate,1,Yes,32252,18341,37502,240,Good,Rural,Rejected
+582,LI1137,Male,Yes,Not Graduate,3,Yes,29905,12240,59700,360,Bad,Urban,Rejected
+583,LI5246,Female,No,Graduate,3,Yes,44478,27955,54806,120,Good,Urban,Approved
+584,LI6337,Female,Yes,Not Graduate,3,Yes,37496,10202,41892,240,Good,Rural,Approved
+585,LI5243,Female,Yes,Graduate,1,No,48155,27573,44866,36,Bad,Urban,Approved
+586,LI4538,Female,No,Graduate,1,No,35751,22647,74202,24,Bad,Rural,Rejected
+587,LI9475,Female,Yes,Not Graduate,1,No,28117,11647,49492,360,Good,Rural,Approved
+588,LI3453,Female,Yes,Graduate,3,No,35497,38301,68086,12,Good,Rural,Rejected
+589,LI8007,Male,Yes,Graduate,1,No,25685,28482,52392,120,Bad,Urban,Rejected
+590,LI6362,Female,Yes,Graduate,3,No,16935,35035,29451,120,Good,Rural,Rejected
+591,LI7919,Male,No,Not Graduate,1,No,25454,14045,48691,36,Good,Urban,Approved
+592,LI4277,Female,No,Graduate,3,Yes,15346,34099,50651,36,Bad,Urban,Rejected
+593,LI6236,Female,Yes,Graduate,1,No,27275,19407,54490,60,Bad,Urban,Rejected
+594,LI9524,Female,Yes,Graduate,3,Yes,12014,30341,58826,120,Bad,Rural,Rejected
+595,LI3708,Male,Yes,Not Graduate,1,No,25599,35773,48066,24,Good,Rural,Rejected
+596,LI4339,Female,Yes,Graduate,3,Yes,37290,23768,44708,360,Good,Urban,Rejected
+597,LI9804,Female,No,Not Graduate,1,No,49401,30179,62889,360,Bad,Rural,Rejected
+598,LI6832,Female,Yes,Not Graduate,1,Yes,26865,10134,26285,360,Bad,Urban,Approved
+599,LI4856,Female,No,Graduate,3,No,49835,27945,67740,24,Good,Urban,Approved
+600,LI6249,Female,Yes,Graduate,1,No,23009,38820,60061,24,Good,Rural,Rejected
+601,LI9358,Male,Yes,Graduate,3,Yes,36236,39349,67499,60,Good,Rural,Rejected
+602,LI8279,Male,Yes,Graduate,3,No,22428,12935,30709,120,Good,Rural,Rejected
+603,LI9849,Female,Yes,Graduate,2,No,19163,39168,29504,36,Good,Rural,Rejected
+604,LI1453,Female,Yes,Graduate,2,Yes,20770,37930,43340,240,Bad,Urban,Rejected
+605,LI6940,Male,No,Not Graduate,1,No,49758,17480,32972,240,Good,Rural,Approved
+606,LI6008,Male,No,Graduate,3,Yes,21639,31072,42055,60,Good,Rural,Rejected
+607,LI4495,Female,Yes,Not Graduate,3,No,10103,11459,34647,24,Good,Rural,Approved
+608,LI3136,Female,Yes,Graduate,3,Yes,32639,38125,49821,240,Bad,Urban,Approved
+609,LI6273,Male,Yes,Not Graduate,2,Yes,10469,18182,32540,12,Good,Urban,Rejected
+610,LI2755,Male,Yes,Not Graduate,2,Yes,44296,32666,48923,360,Good,Urban,Rejected
+611,LI4578,Male,Yes,Not Graduate,1,No,45723,32673,62234,120,Bad,Rural,Rejected
+612,LI8422,Male,No,Not Graduate,1,No,25307,25160,61217,360,Bad,Rural,Approved
+613,LI7035,Female,No,Graduate,3,Yes,46118,29610,42295,240,Good,Rural,Approved
+614,LI5454,Male,Yes,Not Graduate,1,Yes,11378,19864,70460,360,Bad,Rural,Approved
+615,LI5595,Female,Yes,Graduate,2,No,14378,31442,56795,36,Bad,Rural,Rejected
+616,LI7153,Male,No,Not Graduate,1,Yes,34617,14763,70386,12,Good,Urban,Rejected
+617,LI6857,Male,No,Not Graduate,1,No,27388,13605,63291,120,Bad,Urban,Approved
+618,LI8683,Male,Yes,Graduate,2,Yes,45143,26308,49683,120,Good,Urban,Rejected
+619,LI5444,Male,Yes,Not Graduate,3,Yes,44358,19918,59676,24,Good,Rural,Rejected
+620,LI8253,Female,No,Graduate,2,No,41155,25640,31596,12,Good,Rural,Rejected
+621,LI7310,Male,No,Not Graduate,2,No,29403,39323,42678,24,Good,Urban,Approved
+622,LI3736,Male,No,Graduate,1,No,24611,26154,61017,24,Good,Urban,Rejected
+623,LI9842,Male,Yes,Not Graduate,2,Yes,35707,27221,48013,240,Good,Urban,Rejected
+624,LI4501,Male,No,Graduate,3,No,42255,29273,73581,120,Good,Rural,Rejected
+625,LI3454,Male,No,Graduate,3,No,27283,31584,70435,12,Bad,Urban,Approved
+626,LI2129,Male,No,Graduate,1,Yes,25765,17971,71941,36,Bad,Urban,Approved
+627,LI4798,Female,Yes,Graduate,2,No,20828,11932,36980,12,Bad,Urban,Rejected
+628,LI8584,Female,Yes,Not Graduate,1,No,16558,32802,65474,240,Bad,Rural,Rejected
+629,LI7200,Male,Yes,Not Graduate,2,No,30455,36147,29842,240,Good,Rural,Approved
+630,LI3347,Male,Yes,Not Graduate,2,Yes,34265,39817,59672,24,Bad,Urban,Approved
+631,LI1581,Male,No,Not Graduate,1,No,41634,39421,55426,36,Good,Rural,Rejected
+632,LI6162,Male,Yes,Graduate,2,Yes,15286,27134,50159,12,Bad,Rural,Approved
+633,LI1888,Male,Yes,Not Graduate,3,Yes,24114,28145,43912,120,Good,Urban,Rejected
+634,LI6205,Female,No,Graduate,3,No,21004,21347,41270,12,Good,Urban,Rejected
+635,LI9988,Female,No,Graduate,1,No,30808,33018,55377,240,Good,Rural,Rejected
+636,LI4852,Male,Yes,Graduate,2,Yes,13157,34771,26152,360,Bad,Rural,Approved
+637,LI5826,Female,No,Graduate,3,No,36090,26483,42876,60,Bad,Urban,Approved
+638,LI7875,Female,No,Graduate,3,No,18396,38081,35358,360,Bad,Rural,Rejected
+639,LI6017,Male,No,Not Graduate,2,No,14133,27188,51807,120,Bad,Urban,Rejected
+640,LI3654,Female,No,Graduate,2,No,48210,26176,40426,36,Good,Rural,Approved
+641,LI8086,Male,Yes,Graduate,1,No,28158,14606,33979,12,Bad,Rural,Rejected
+642,LI2683,Female,No,Graduate,1,Yes,36782,39279,60548,12,Bad,Urban,Rejected
+643,LI6330,Male,Yes,Graduate,1,No,16949,18456,60708,120,Good,Rural,Rejected
+644,LI5091,Female,Yes,Not Graduate,1,Yes,27002,25228,69291,36,Bad,Urban,Approved
+645,LI3512,Female,Yes,Graduate,3,Yes,42542,36844,48288,360,Bad,Urban,Approved
+646,LI5040,Male,Yes,Not Graduate,2,No,12073,36076,37928,360,Good,Urban,Rejected
+647,LI9685,Female,Yes,Graduate,1,Yes,36446,23151,73509,12,Good,Urban,Approved
+648,LI7695,Male,Yes,Graduate,2,Yes,37165,30100,66730,240,Good,Rural,Approved
+649,LI9587,Female,No,Graduate,3,No,10434,32581,61956,36,Bad,Rural,Approved
+650,LI8974,Female,Yes,Not Graduate,1,No,20401,24869,40379,240,Bad,Rural,Approved
+651,LI6107,Female,No,Not Graduate,2,No,28502,36278,28977,120,Good,Rural,Rejected
+652,LI2834,Male,Yes,Graduate,3,No,12872,18206,44545,240,Good,Rural,Approved
+653,LI8267,Female,Yes,Not Graduate,1,Yes,25177,32665,51156,240,Good,Urban,Approved
+654,LI4160,Male,No,Not Graduate,3,Yes,22775,32299,31059,120,Bad,Rural,Rejected
+655,LI5078,Female,Yes,Not Graduate,1,Yes,14926,24065,63722,36,Bad,Urban,Approved
+656,LI6786,Male,Yes,Graduate,2,No,15040,12535,73567,240,Bad,Urban,Rejected
+657,LI2729,Female,Yes,Graduate,3,No,32658,25575,46755,240,Good,Rural,Rejected
+658,LI9049,Female,No,Not Graduate,1,Yes,18833,28709,57112,36,Bad,Rural,Approved
+659,LI2380,Male,No,Not Graduate,1,No,38128,17595,48267,360,Good,Rural,Rejected
+660,LI6942,Male,Yes,Graduate,1,No,44072,38487,66024,120,Good,Rural,Rejected
+661,LI4590,Male,Yes,Graduate,3,No,22419,12400,40050,36,Good,Urban,Rejected
+662,LI2112,Male,No,Graduate,2,No,11108,11953,60156,36,Bad,Rural,Approved
+663,LI8622,Female,Yes,Graduate,1,Yes,13431,17413,66133,36,Bad,Urban,Approved
+664,LI7932,Male,Yes,Graduate,1,No,38319,21341,42458,240,Good,Urban,Rejected
+665,LI4732,Female,No,Graduate,2,No,13509,23361,46578,240,Good,Urban,Rejected
+666,LI4855,Female,No,Graduate,1,No,20363,30657,43633,360,Bad,Rural,Approved
+667,LI5068,Male,Yes,Graduate,2,No,48695,22347,71305,360,Bad,Rural,Rejected
+668,LI3024,Male,Yes,Not Graduate,2,No,48309,38374,52098,120,Bad,Urban,Rejected
+669,LI3252,Female,Yes,Not Graduate,2,Yes,41589,37798,71070,60,Bad,Urban,Rejected
+670,LI7115,Male,No,Not Graduate,1,No,29853,24389,38838,240,Bad,Urban,Rejected
+671,LI1074,Female,Yes,Graduate,1,Yes,17284,26173,62414,360,Bad,Urban,Rejected
+672,LI5962,Female,Yes,Graduate,3,No,40950,22234,25223,60,Bad,Urban,Rejected
+673,LI9467,Male,Yes,Not Graduate,2,Yes,37462,29779,45300,24,Good,Rural,Rejected
+674,LI6785,Female,Yes,Graduate,1,No,33598,15205,58707,120,Bad,Rural,Approved
+675,LI6982,Male,No,Graduate,1,No,33837,39857,32397,360,Good,Urban,Rejected
+676,LI1366,Female,No,Not Graduate,3,No,14088,13638,34514,360,Bad,Urban,Rejected
+677,LI4270,Male,No,Graduate,2,Yes,19907,30789,60958,240,Bad,Urban,Approved
+678,LI9752,Female,Yes,Graduate,3,Yes,14297,35945,62008,60,Bad,Rural,Approved
+679,LI4096,Male,No,Graduate,1,Yes,34902,14544,55342,120,Bad,Rural,Approved
+680,LI9421,Male,Yes,Not Graduate,1,Yes,14159,19752,30675,12,Bad,Rural,Rejected
+681,LI6709,Female,No,Graduate,3,No,15614,12353,59640,24,Bad,Rural,Rejected
+682,LI3007,Female,No,Graduate,1,No,19127,34117,41091,36,Good,Rural,Approved
+683,LI5253,Male,No,Graduate,1,Yes,40230,37609,39387,360,Good,Urban,Rejected
+684,LI8753,Male,No,Not Graduate,3,Yes,17145,26544,55075,120,Bad,Rural,Rejected
+685,LI3778,Female,No,Not Graduate,3,Yes,23818,39167,43200,120,Good,Rural,Approved
+686,LI5141,Male,No,Graduate,3,No,18374,36396,64651,240,Bad,Rural,Rejected
+687,LI6226,Male,Yes,Not Graduate,3,No,37194,20736,69707,36,Bad,Urban,Rejected
+688,LI2539,Female,No,Graduate,1,Yes,42909,29714,40856,36,Good,Urban,Rejected
+689,LI2979,Female,No,Not Graduate,2,No,14960,11367,62086,24,Good,Urban,Approved
+690,LI9133,Male,No,Not Graduate,1,No,14139,33361,63294,24,Bad,Rural,Approved
+691,LI9862,Male,No,Not Graduate,1,Yes,16427,32232,46769,240,Bad,Urban,Rejected
+692,LI7025,Male,No,Graduate,2,Yes,36015,28380,49846,36,Bad,Urban,Approved
+693,LI5925,Male,No,Not Graduate,1,No,21383,13656,68216,120,Good,Urban,Approved
+694,LI8452,Female,No,Not Graduate,2,No,22887,35632,48323,120,Bad,Rural,Approved
+695,LI3122,Female,No,Graduate,2,Yes,18376,21676,61601,360,Bad,Urban,Rejected
+696,LI8345,Female,No,Graduate,1,No,36584,17194,58739,60,Bad,Rural,Rejected
+697,LI4956,Male,No,Not Graduate,3,Yes,40072,35289,63229,120,Good,Rural,Approved
+698,LI8385,Female,Yes,Graduate,1,Yes,23520,12776,64142,36,Good,Rural,Approved
+699,LI7435,Male,No,Not Graduate,3,Yes,37342,26472,72996,240,Good,Rural,Approved
+700,LI9155,Male,Yes,Not Graduate,3,Yes,17092,27630,71968,360,Bad,Urban,Rejected
+701,LI2888,Male,Yes,Not Graduate,3,Yes,20178,11390,61324,24,Good,Urban,Approved
+702,LI2726,Male,No,Not Graduate,2,Yes,34246,28931,33011,12,Good,Urban,Rejected
+703,LI4147,Female,No,Graduate,1,Yes,44966,19163,43983,360,Good,Urban,Rejected
+704,LI3787,Male,No,Not Graduate,2,No,26900,31845,40022,240,Bad,Rural,Rejected
+705,LI6156,Female,Yes,Not Graduate,2,Yes,21015,14311,46412,60,Good,Urban,Rejected
+706,LI3636,Female,Yes,Not Graduate,1,Yes,41072,33233,38941,120,Bad,Urban,Approved
+707,LI5874,Female,Yes,Not Graduate,1,No,28628,17784,74349,12,Good,Rural,Approved
+708,LI6755,Female,No,Not Graduate,2,Yes,37039,23470,47083,120,Good,Urban,Approved
+709,LI5523,Male,No,Not Graduate,1,No,47841,26190,52071,36,Bad,Urban,Rejected
+710,LI9888,Male,No,Not Graduate,3,No,14219,15042,26360,360,Bad,Rural,Rejected
+711,LI4080,Male,No,Graduate,2,No,45341,32314,47021,24,Bad,Rural,Approved
+712,LI6076,Male,Yes,Graduate,1,No,33248,35710,50456,240,Bad,Urban,Rejected
+713,LI1830,Female,No,Graduate,3,Yes,30996,13777,31297,12,Bad,Urban,Approved
+714,LI9576,Male,Yes,Not Graduate,1,Yes,38033,35177,55796,36,Good,Rural,Rejected
+715,LI5126,Female,No,Not Graduate,3,Yes,38519,25935,51828,12,Good,Urban,Rejected
+716,LI9351,Male,No,Not Graduate,3,Yes,23564,24854,50246,12,Good,Urban,Rejected
+717,LI5030,Male,Yes,Not Graduate,2,Yes,35601,14875,44241,240,Good,Urban,Approved
+718,LI7856,Female,Yes,Graduate,1,Yes,20507,13875,72790,240,Bad,Urban,Approved
+719,LI4639,Male,No,Graduate,2,No,10898,23863,40511,360,Good,Urban,Rejected
+720,LI5194,Female,No,Not Graduate,1,Yes,42763,32745,61270,24,Bad,Urban,Rejected
+721,LI3247,Female,Yes,Not Graduate,3,No,17131,38476,66525,240,Bad,Urban,Rejected
+722,LI2943,Female,Yes,Graduate,3,Yes,37628,11808,48294,120,Good,Rural,Approved
+723,LI7040,Female,No,Graduate,2,Yes,15501,15615,34578,12,Bad,Urban,Approved
+724,LI1926,Female,Yes,Not Graduate,3,Yes,21485,12291,72359,360,Bad,Rural,Rejected
+725,LI5101,Male,No,Graduate,1,No,34481,24166,52307,360,Bad,Urban,Approved
+726,LI5978,Female,No,Not Graduate,2,No,41898,32748,70701,12,Bad,Urban,Approved
+727,LI4733,Male,Yes,Graduate,3,No,18266,23295,61347,240,Good,Rural,Approved
+728,LI9626,Male,Yes,Graduate,1,Yes,30319,28546,65519,120,Bad,Urban,Approved
+729,LI3295,Female,Yes,Not Graduate,2,Yes,44884,29533,28926,12,Good,Urban,Rejected
+730,LI1307,Male,No,Not Graduate,1,Yes,10111,29905,68483,240,Good,Urban,Rejected
+731,LI2428,Female,Yes,Not Graduate,2,No,28828,12291,58901,240,Bad,Urban,Approved
+732,LI6993,Male,Yes,Not Graduate,1,No,45908,19166,26108,12,Bad,Urban,Rejected
+733,LI9551,Female,No,Not Graduate,2,Yes,39961,30446,31139,360,Bad,Urban,Approved
+734,LI5444,Female,No,Not Graduate,3,Yes,45341,29869,29876,240,Bad,Urban,Approved
+735,LI4053,Female,Yes,Not Graduate,2,Yes,41108,26528,47020,12,Bad,Urban,Approved
+736,LI8562,Male,Yes,Graduate,3,Yes,13293,28160,46713,12,Bad,Rural,Rejected
+737,LI8529,Female,Yes,Graduate,3,Yes,38934,15295,51002,36,Good,Urban,Approved
+738,LI5377,Male,Yes,Graduate,2,No,10493,11193,71469,24,Bad,Rural,Rejected
+739,LI9303,Male,Yes,Not Graduate,2,Yes,38141,18015,69362,360,Good,Rural,Rejected
+740,LI4114,Female,Yes,Not Graduate,3,No,22984,17404,64219,240,Bad,Urban,Rejected
+741,LI7917,Male,No,Not Graduate,2,No,39116,33706,46165,60,Bad,Urban,Rejected
+742,LI3151,Male,No,Graduate,2,Yes,11189,32152,34542,36,Bad,Urban,Approved
+743,LI9886,Male,No,Graduate,2,No,24440,33898,73013,24,Bad,Urban,Approved
+744,LI1929,Male,No,Not Graduate,2,No,33355,37123,29370,36,Good,Rural,Approved
+745,LI2808,Female,No,Not Graduate,3,Yes,20016,20589,71469,120,Good,Rural,Rejected
+746,LI1136,Female,No,Graduate,1,No,28883,23328,56414,60,Good,Rural,Approved
+747,LI1898,Male,Yes,Graduate,3,No,24190,10396,53504,240,Bad,Urban,Approved
+748,LI9000,Female,No,Graduate,2,No,28708,24922,40940,12,Bad,Rural,Approved
+749,LI3779,Female,Yes,Graduate,2,No,39299,26688,45928,24,Good,Urban,Rejected
+750,LI4389,Female,No,Not Graduate,1,Yes,39562,23404,57190,12,Good,Rural,Rejected
+751,LI4714,Female,No,Not Graduate,1,No,27289,38322,70887,360,Bad,Urban,Rejected
+752,LI5710,Female,No,Graduate,1,Yes,49209,17410,61143,60,Bad,Rural,Approved
+753,LI4851,Male,No,Graduate,3,No,47392,39952,68318,240,Bad,Urban,Rejected
+754,LI4934,Male,Yes,Not Graduate,1,Yes,20704,11997,61792,360,Good,Rural,Approved
+755,LI3661,Female,No,Not Graduate,3,No,48044,24987,67863,12,Bad,Urban,Approved
+756,LI9381,Male,Yes,Not Graduate,2,Yes,13379,21993,52724,360,Good,Rural,Approved
+757,LI3633,Female,Yes,Graduate,3,No,30522,25500,28712,24,Bad,Rural,Approved
+758,LI2148,Female,No,Not Graduate,2,No,32347,37009,57734,24,Good,Urban,Approved
+759,LI4157,Female,Yes,Not Graduate,3,No,16487,36082,42743,360,Bad,Urban,Rejected
+760,LI7698,Female,No,Graduate,1,No,43348,19970,26332,60,Good,Urban,Approved
+761,LI7192,Male,No,Graduate,3,No,12729,26531,73525,240,Good,Rural,Approved
+762,LI2980,Female,Yes,Not Graduate,1,No,20725,24550,62342,36,Good,Urban,Rejected
+763,LI2662,Female,Yes,Graduate,1,No,47793,24362,60825,36,Bad,Rural,Approved
+764,LI4040,Male,No,Graduate,2,No,47737,26566,55171,12,Bad,Urban,Approved
+765,LI4150,Female,Yes,Not Graduate,2,No,12441,11007,64918,60,Good,Rural,Approved
+766,LI6552,Male,No,Graduate,3,Yes,45181,17073,51340,60,Bad,Urban,Rejected
+767,LI7235,Female,No,Not Graduate,1,Yes,39195,32147,32382,24,Bad,Rural,Approved
+768,LI1427,Female,Yes,Not Graduate,1,Yes,14926,22645,58671,240,Good,Rural,Approved
+769,LI9815,Male,No,Graduate,1,Yes,31401,27056,59644,12,Bad,Rural,Rejected
+770,LI7181,Male,No,Not Graduate,3,Yes,18822,27166,60152,36,Bad,Rural,Approved
+771,LI5556,Male,No,Not Graduate,3,Yes,25031,13658,71000,240,Good,Urban,Approved
+772,LI3390,Male,No,Not Graduate,1,No,33590,10701,44960,360,Good,Urban,Rejected
+773,LI1504,Male,No,Not Graduate,2,Yes,41267,26872,58877,120,Good,Rural,Approved
+774,LI1952,Male,No,Graduate,2,No,47664,25827,25819,24,Good,Urban,Approved
+775,LI4089,Female,No,Not Graduate,1,Yes,20485,39205,73931,120,Bad,Rural,Approved
+776,LI4841,Male,No,Not Graduate,1,Yes,35479,14038,48052,12,Bad,Urban,Approved
+777,LI6642,Male,No,Graduate,1,Yes,36644,29654,44677,360,Bad,Rural,Rejected
+778,LI6312,Male,No,Not Graduate,2,No,35725,33245,41467,60,Good,Urban,Rejected
+779,LI8833,Female,No,Graduate,2,No,20468,35735,70587,24,Bad,Rural,Rejected
+780,LI9189,Female,No,Graduate,2,Yes,17023,28191,31168,36,Good,Rural,Rejected
+781,LI9945,Male,Yes,Not Graduate,1,Yes,11018,17044,40644,60,Good,Urban,Rejected
+782,LI1203,Female,Yes,Not Graduate,2,No,19661,13583,43538,12,Bad,Rural,Rejected
+783,LI4567,Male,Yes,Graduate,3,Yes,33006,10637,37096,12,Good,Urban,Rejected
+784,LI9223,Female,Yes,Not Graduate,2,Yes,15743,34930,61861,120,Good,Rural,Approved
+785,LI9966,Male,Yes,Graduate,1,No,33172,36443,58817,12,Bad,Rural,Rejected
+786,LI5408,Female,No,Graduate,2,Yes,48433,37995,65807,24,Bad,Urban,Approved
+787,LI8980,Male,No,Not Graduate,1,No,44007,10642,69229,60,Good,Urban,Rejected
+788,LI5237,Female,Yes,Graduate,2,Yes,17100,39935,35646,360,Good,Urban,Rejected
+789,LI6136,Female,No,Graduate,1,No,11937,29339,46794,12,Bad,Urban,Rejected
+790,LI4320,Female,Yes,Not Graduate,3,Yes,19732,22371,58114,36,Bad,Rural,Approved
+791,LI8036,Female,No,Graduate,3,Yes,20109,12753,37080,360,Bad,Rural,Rejected
+792,LI6868,Female,No,Not Graduate,3,No,40509,37977,64868,36,Bad,Urban,Approved
+793,LI9059,Female,No,Graduate,2,Yes,17604,13643,40909,240,Bad,Rural,Rejected
+794,LI6163,Male,No,Not Graduate,1,No,37053,24319,52937,36,Bad,Urban,Approved
+795,LI3832,Male,No,Not Graduate,3,No,29902,19866,64562,60,Bad,Rural,Approved
+796,LI5297,Female,Yes,Not Graduate,3,Yes,24715,39071,26072,120,Bad,Urban,Approved
+797,LI5959,Female,No,Not Graduate,2,Yes,47249,13883,70728,120,Good,Urban,Approved
+798,LI5379,Male,Yes,Graduate,3,No,47356,20645,64282,120,Bad,Urban,Rejected
+799,LI8095,Female,Yes,Graduate,1,No,47435,13198,37806,120,Bad,Rural,Approved
+800,LI2954,Male,No,Graduate,1,No,25419,12322,36835,60,Bad,Rural,Approved
+801,LI2286,Male,No,Not Graduate,3,Yes,11053,15559,73213,24,Bad,Rural,Rejected
+802,LI4670,Male,No,Not Graduate,1,No,10535,36635,39867,12,Bad,Urban,Rejected
+803,LI3826,Female,Yes,Graduate,2,No,40318,17685,38595,60,Good,Rural,Rejected
+804,LI7120,Female,No,Not Graduate,1,Yes,41750,14387,56008,12,Good,Urban,Approved
+805,LI1536,Female,Yes,Not Graduate,2,No,44636,18078,57502,12,Bad,Rural,Rejected
+806,LI8219,Female,Yes,Graduate,2,No,12586,35809,53649,36,Good,Rural,Approved
+807,LI8012,Female,Yes,Graduate,3,Yes,41689,29492,58447,36,Bad,Rural,Rejected
+808,LI7413,Male,Yes,Graduate,2,Yes,49158,21734,74413,12,Good,Rural,Rejected
+809,LI8097,Male,No,Graduate,2,Yes,26451,10958,61005,120,Good,Rural,Approved
+810,LI9527,Female,Yes,Graduate,1,Yes,41153,39520,54415,36,Bad,Rural,Rejected
+811,LI2777,Female,No,Not Graduate,1,No,17218,16284,60279,120,Good,Rural,Approved
+812,LI5003,Female,No,Graduate,1,Yes,19427,35705,58023,360,Good,Rural,Rejected
+813,LI7404,Female,Yes,Graduate,3,No,29176,18002,62199,12,Good,Urban,Approved
+814,LI2682,Male,Yes,Not Graduate,2,Yes,11098,18517,62148,120,Bad,Rural,Rejected
+815,LI9847,Male,No,Graduate,2,Yes,14186,19604,30749,360,Good,Urban,Rejected
+816,LI4642,Female,Yes,Graduate,1,No,42887,17450,33013,240,Good,Rural,Rejected
+817,LI5763,Male,No,Graduate,3,Yes,15710,27115,53473,240,Bad,Rural,Rejected
+818,LI8406,Male,Yes,Graduate,2,No,37770,37581,30439,12,Good,Rural,Approved
+819,LI5718,Female,Yes,Graduate,2,Yes,13300,39862,58444,360,Good,Urban,Approved
+820,LI6093,Male,Yes,Not Graduate,1,No,35198,15831,74898,12,Good,Rural,Rejected
+821,LI1915,Male,Yes,Not Graduate,2,No,15393,37219,74360,60,Bad,Urban,Rejected
+822,LI3825,Female,Yes,Graduate,3,No,14697,29972,70093,60,Bad,Urban,Approved
+823,LI3926,Male,Yes,Graduate,3,No,47529,24529,62023,360,Good,Urban,Approved
+824,LI7326,Male,No,Graduate,3,Yes,45468,17493,37398,36,Good,Rural,Rejected
+825,LI6342,Male,No,Graduate,2,Yes,49429,25020,37976,36,Bad,Urban,Approved
+826,LI1358,Female,Yes,Not Graduate,1,Yes,41476,37437,62451,12,Bad,Rural,Approved
+827,LI6290,Male,Yes,Graduate,2,Yes,15964,37444,41298,240,Bad,Urban,Rejected
+828,LI6942,Male,Yes,Graduate,2,No,49095,26220,36045,24,Bad,Urban,Approved
+829,LI6008,Male,No,Not Graduate,1,Yes,35103,14582,53268,360,Good,Urban,Approved
+830,LI1080,Male,No,Graduate,3,No,30609,19159,55943,12,Bad,Urban,Rejected
+831,LI3294,Female,No,Not Graduate,2,No,33537,16186,38029,24,Bad,Urban,Approved
+832,LI4048,Female,No,Graduate,3,No,48445,27055,31643,360,Good,Urban,Rejected
+833,LI1267,Female,Yes,Graduate,2,Yes,22975,11428,62939,60,Bad,Urban,Approved
+834,LI8977,Male,No,Not Graduate,1,No,13979,19176,41168,120,Good,Rural,Rejected
+835,LI9050,Male,Yes,Graduate,2,No,14361,31502,60998,36,Bad,Urban,Approved
+836,LI7084,Female,No,Graduate,3,No,36476,21162,64801,360,Good,Urban,Rejected
+837,LI4528,Female,No,Not Graduate,2,No,25068,24013,50263,36,Good,Rural,Rejected
+838,LI1575,Female,No,Graduate,2,Yes,11156,13812,48088,12,Bad,Rural,Rejected
+839,LI5332,Female,No,Not Graduate,3,No,26587,15763,38331,12,Good,Urban,Rejected
+840,LI6128,Male,Yes,Not Graduate,2,No,42946,25582,66213,240,Bad,Rural,Approved
+841,LI3321,Female,No,Graduate,2,No,34445,14649,48612,24,Bad,Rural,Rejected
+842,LI7671,Female,Yes,Graduate,1,No,28487,13515,35030,36,Bad,Urban,Approved
+843,LI4091,Female,Yes,Not Graduate,3,No,40643,34380,66541,24,Bad,Urban,Approved
+844,LI3383,Female,Yes,Not Graduate,2,No,37713,28995,32048,12,Bad,Rural,Rejected
+845,LI4250,Female,No,Graduate,1,Yes,37398,31325,56308,36,Good,Rural,Approved
+846,LI6544,Male,Yes,Graduate,1,Yes,28982,21848,41812,240,Good,Urban,Rejected
+847,LI4104,Male,No,Not Graduate,1,Yes,44271,11221,62440,12,Bad,Urban,Approved
+848,LI9910,Male,Yes,Not Graduate,1,No,47281,14509,67791,36,Good,Urban,Rejected
+849,LI6618,Female,Yes,Not Graduate,1,No,20957,13463,39556,24,Bad,Urban,Rejected
+850,LI6430,Female,Yes,Graduate,1,No,24581,14005,51087,36,Bad,Rural,Approved
+851,LI9812,Male,Yes,Graduate,1,Yes,32765,35528,51640,24,Bad,Urban,Approved
+852,LI9162,Male,Yes,Not Graduate,2,Yes,10785,11563,32947,36,Bad,Urban,Rejected
+853,LI8930,Male,No,Graduate,1,Yes,46099,36156,40961,360,Bad,Urban,Rejected
+854,LI5054,Male,No,Graduate,1,No,15426,13682,30075,24,Bad,Rural,Approved
+855,LI1492,Male,No,Graduate,2,No,31336,31793,40940,60,Good,Rural,Rejected
+856,LI5863,Male,No,Graduate,2,No,41600,15420,64628,12,Good,Rural,Approved
+857,LI7776,Male,Yes,Graduate,1,Yes,24972,18085,35162,360,Good,Rural,Approved
+858,LI1033,Male,No,Graduate,2,No,17062,22292,33675,12,Bad,Rural,Approved
+859,LI4856,Female,Yes,Not Graduate,2,No,30013,21100,57454,36,Good,Rural,Rejected
+860,LI8754,Female,No,Graduate,3,No,47516,16584,59783,12,Good,Rural,Approved
+861,LI4090,Male,Yes,Not Graduate,1,No,33834,22426,62650,24,Bad,Rural,Rejected
+862,LI5435,Female,Yes,Graduate,1,Yes,34195,18274,66030,36,Good,Rural,Rejected
+863,LI8717,Male,No,Not Graduate,3,No,17668,39195,40838,12,Good,Urban,Rejected
+864,LI1303,Female,Yes,Not Graduate,1,No,30415,11088,27527,120,Good,Rural,Approved
+865,LI7096,Male,Yes,Not Graduate,3,Yes,18138,38756,63178,60,Good,Rural,Rejected
+866,LI3365,Male,Yes,Graduate,3,No,43463,18402,50084,12,Good,Rural,Approved
+867,LI7543,Female,Yes,Not Graduate,3,Yes,43937,16211,29089,12,Good,Rural,Approved
+868,LI3124,Female,Yes,Not Graduate,2,Yes,49647,13441,41859,36,Bad,Urban,Approved
+869,LI1878,Male,Yes,Graduate,3,No,17190,35339,26585,36,Bad,Rural,Rejected
+870,LI4055,Male,Yes,Not Graduate,1,No,30534,31164,31000,120,Good,Rural,Rejected
+871,LI8684,Female,No,Graduate,2,No,31617,13341,70700,36,Good,Urban,Approved
+872,LI3480,Female,Yes,Not Graduate,2,Yes,22679,12896,43164,60,Good,Urban,Rejected
+873,LI4634,Female,Yes,Graduate,3,Yes,35980,33974,53795,120,Bad,Rural,Approved
+874,LI8987,Female,Yes,Graduate,1,Yes,30377,39390,26979,60,Bad,Rural,Rejected
+875,LI2002,Male,Yes,Graduate,2,No,25148,29766,62926,360,Good,Urban,Rejected
+876,LI7784,Male,Yes,Graduate,3,Yes,19838,20330,52063,240,Bad,Rural,Approved
+877,LI9729,Male,No,Not Graduate,3,Yes,14160,27089,35104,360,Bad,Urban,Rejected
+878,LI4433,Female,No,Not Graduate,2,No,37204,18256,46239,24,Bad,Urban,Approved
+879,LI7729,Female,No,Not Graduate,3,Yes,15946,24047,47576,360,Good,Rural,Approved
+880,LI4371,Male,Yes,Not Graduate,1,Yes,23710,29604,28690,120,Good,Rural,Approved
+881,LI1194,Male,No,Graduate,2,No,18490,39288,25063,12,Bad,Rural,Rejected
+882,LI9464,Female,No,Graduate,3,No,27061,29970,27216,60,Good,Rural,Rejected
+883,LI2335,Female,No,Graduate,1,No,27403,14815,62653,24,Bad,Rural,Rejected
+884,LI1893,Female,No,Graduate,2,Yes,36036,29570,66058,240,Good,Urban,Approved
+885,LI9237,Female,No,Not Graduate,3,No,17590,36817,55686,60,Bad,Urban,Rejected
+886,LI3024,Female,Yes,Graduate,2,No,32599,39002,31413,360,Bad,Urban,Rejected
+887,LI7701,Male,No,Not Graduate,3,No,39623,39503,67008,60,Bad,Rural,Rejected
+888,LI8701,Male,Yes,Not Graduate,1,Yes,42815,19913,72155,36,Good,Urban,Rejected
+889,LI1825,Female,Yes,Graduate,3,No,16389,31063,68322,24,Bad,Rural,Approved
+890,LI5964,Male,No,Not Graduate,2,Yes,33692,21987,59292,24,Good,Urban,Rejected
+891,LI5070,Male,No,Not Graduate,2,Yes,19783,18751,49299,24,Good,Urban,Approved
+892,LI1896,Male,Yes,Graduate,3,No,37019,32542,28102,240,Bad,Rural,Approved
+893,LI9632,Male,No,Not Graduate,1,No,11644,39931,68451,360,Good,Rural,Approved
+894,LI9751,Female,No,Graduate,3,Yes,35653,34256,66896,120,Bad,Rural,Approved
+895,LI2109,Male,Yes,Not Graduate,2,No,30585,30376,58015,36,Good,Rural,Rejected
+896,LI2633,Male,Yes,Graduate,3,No,28378,14771,49946,24,Bad,Rural,Approved
+897,LI4116,Female,Yes,Not Graduate,3,Yes,30584,32099,48379,12,Bad,Rural,Approved
+898,LI3795,Female,No,Graduate,3,Yes,13360,29838,30995,240,Good,Rural,Rejected
+899,LI6122,Male,No,Graduate,1,Yes,24631,38642,31986,120,Bad,Urban,Approved
+900,LI1348,Male,No,Not Graduate,3,Yes,23626,20423,66366,240,Good,Urban,Rejected
+901,LI9342,Male,No,Graduate,3,No,35683,36798,59812,36,Good,Rural,Approved
+902,LI8307,Male,No,Graduate,1,Yes,49802,27107,56500,360,Good,Rural,Approved
+903,LI6287,Male,No,Graduate,1,No,15430,36250,47568,120,Good,Rural,Rejected
+904,LI5330,Male,No,Graduate,2,No,21155,36640,71869,60,Good,Urban,Approved
+905,LI6240,Female,Yes,Graduate,2,No,36807,17907,49008,36,Good,Rural,Rejected
+906,LI3375,Female,Yes,Graduate,2,No,43462,29760,43326,12,Good,Urban,Approved
+907,LI6466,Female,No,Not Graduate,3,Yes,47734,34873,59012,36,Bad,Rural,Rejected
+908,LI2684,Female,Yes,Not Graduate,2,Yes,44720,11387,69241,360,Good,Rural,Approved
+909,LI6364,Female,Yes,Not Graduate,2,Yes,10146,17588,25057,120,Bad,Urban,Rejected
+910,LI9612,Male,No,Not Graduate,1,Yes,19554,32188,28750,240,Bad,Rural,Approved
+911,LI8825,Male,No,Not Graduate,1,Yes,10227,25725,51133,60,Good,Rural,Approved
+912,LI9695,Female,No,Graduate,1,No,43056,33106,61761,24,Bad,Rural,Rejected
+913,LI5445,Male,Yes,Not Graduate,3,No,25402,12478,67274,36,Good,Urban,Approved
+914,LI5346,Female,No,Not Graduate,2,No,32370,24709,32885,24,Bad,Urban,Rejected
+915,LI7025,Female,No,Graduate,2,No,47044,19897,38607,24,Bad,Urban,Approved
+916,LI8432,Female,No,Graduate,1,Yes,39286,36409,37640,240,Good,Urban,Approved
+917,LI5974,Male,No,Graduate,1,No,41014,21555,37670,360,Good,Urban,Approved
+918,LI4658,Male,No,Graduate,3,Yes,40696,13265,50930,240,Bad,Urban,Rejected
+919,LI4784,Female,No,Not Graduate,1,No,20189,39824,64675,120,Bad,Urban,Approved
+920,LI8991,Male,Yes,Graduate,1,No,34757,27191,67025,360,Bad,Urban,Approved
+921,LI4934,Male,Yes,Graduate,2,No,38293,20914,57334,240,Bad,Rural,Approved
+922,LI1640,Female,No,Graduate,2,No,48874,28359,46460,360,Bad,Urban,Approved
+923,LI2735,Male,Yes,Not Graduate,2,No,27150,34040,35281,240,Bad,Urban,Rejected
+924,LI4801,Male,Yes,Graduate,2,Yes,26930,19608,63471,60,Good,Urban,Approved
+925,LI8853,Female,No,Graduate,2,No,35220,19291,48824,360,Bad,Urban,Approved
+926,LI3516,Male,No,Graduate,2,No,47626,11916,28327,36,Bad,Urban,Rejected
+927,LI2439,Male,No,Not Graduate,3,Yes,13838,32175,53344,240,Bad,Urban,Rejected
+928,LI3883,Male,No,Not Graduate,3,Yes,14114,27310,71718,24,Bad,Urban,Rejected
+929,LI3679,Male,Yes,Not Graduate,3,Yes,10420,39579,36016,36,Good,Rural,Rejected
+930,LI4299,Male,No,Not Graduate,1,No,13964,24224,34149,12,Bad,Rural,Rejected
+931,LI1272,Female,Yes,Graduate,2,Yes,32192,23607,56266,360,Bad,Rural,Rejected
+932,LI3835,Female,No,Graduate,1,No,22213,14949,45460,60,Good,Urban,Approved
+933,LI6186,Female,Yes,Not Graduate,3,Yes,34149,37110,57490,360,Good,Urban,Rejected
+934,LI3027,Female,No,Graduate,3,Yes,16425,11426,32880,24,Good,Urban,Rejected
+935,LI3294,Male,No,Graduate,3,No,29899,25898,36142,12,Good,Urban,Rejected
+936,LI7328,Female,Yes,Not Graduate,3,No,14165,13508,69349,60,Bad,Urban,Approved
+937,LI6653,Female,No,Not Graduate,2,Yes,15611,36842,51993,240,Bad,Urban,Rejected
+938,LI3400,Male,No,Not Graduate,3,Yes,16071,34220,71266,240,Bad,Urban,Rejected
+939,LI1137,Female,No,Graduate,3,Yes,37207,14254,55087,24,Bad,Urban,Rejected
+940,LI7601,Male,No,Graduate,1,No,26328,26768,71825,36,Good,Rural,Rejected
+941,LI8812,Male,Yes,Graduate,1,No,24465,34230,36492,36,Good,Rural,Approved
+942,LI9462,Female,Yes,Not Graduate,2,Yes,11464,11445,59162,24,Good,Rural,Rejected
+943,LI9092,Male,Yes,Not Graduate,1,No,25584,33502,63350,12,Bad,Rural,Approved
+944,LI6309,Female,No,Graduate,1,Yes,27112,30755,70022,60,Good,Urban,Approved
+945,LI1817,Male,Yes,Graduate,3,Yes,41868,11976,68589,36,Good,Rural,Rejected
+946,LI8374,Female,No,Not Graduate,3,Yes,30704,20584,47901,24,Bad,Rural,Approved
+947,LI8198,Male,Yes,Graduate,3,Yes,39628,19172,67203,36,Bad,Urban,Rejected
+948,LI3896,Female,No,Graduate,1,Yes,26557,23020,51083,12,Bad,Urban,Approved
+949,LI1450,Female,No,Not Graduate,3,Yes,38076,35817,72460,60,Bad,Urban,Approved
+950,LI8309,Male,No,Not Graduate,1,Yes,24703,39920,62715,12,Good,Urban,Approved
+951,LI1568,Male,Yes,Not Graduate,1,Yes,41776,26166,25610,360,Bad,Urban,Rejected
+952,LI4372,Male,No,Graduate,1,Yes,14110,25552,36493,120,Bad,Rural,Approved
+953,LI5486,Male,No,Not Graduate,2,Yes,41778,22062,41844,240,Good,Urban,Approved
+954,LI6155,Female,No,Graduate,1,No,28508,28155,36092,360,Bad,Urban,Rejected
+955,LI3752,Male,Yes,Not Graduate,1,Yes,32741,36966,45395,60,Bad,Rural,Rejected
+956,LI1968,Female,Yes,Graduate,1,Yes,35727,13464,59155,12,Bad,Urban,Rejected
+957,LI3433,Male,Yes,Not Graduate,3,Yes,47371,16846,49444,120,Bad,Rural,Rejected
+958,LI6351,Male,Yes,Not Graduate,1,Yes,20584,11470,51897,360,Good,Urban,Approved
+959,LI7382,Male,No,Graduate,1,No,13230,10262,59135,60,Good,Rural,Rejected
+960,LI9681,Male,Yes,Graduate,3,No,29678,11835,51068,120,Bad,Urban,Rejected
+961,LI4258,Female,No,Not Graduate,3,No,13020,27301,66630,120,Good,Rural,Rejected
+962,LI7193,Male,Yes,Graduate,1,Yes,30957,22296,69395,12,Good,Rural,Approved
+963,LI8343,Male,No,Not Graduate,2,Yes,33916,21819,60808,36,Good,Rural,Rejected
+964,LI7288,Male,Yes,Graduate,2,No,22632,38314,61928,60,Good,Urban,Approved
+965,LI7155,Female,No,Not Graduate,3,No,20390,34429,42467,36,Good,Rural,Rejected
+966,LI2413,Male,Yes,Graduate,3,No,13616,10927,44456,240,Good,Urban,Approved
+967,LI6203,Female,Yes,Graduate,1,No,43761,38617,48698,240,Good,Rural,Approved
+968,LI9621,Female,Yes,Not Graduate,1,Yes,45169,12805,63999,240,Bad,Rural,Approved
+969,LI6267,Female,Yes,Graduate,3,Yes,12809,10496,61138,360,Bad,Rural,Rejected
+970,LI5319,Female,No,Graduate,3,No,27845,28317,64194,240,Good,Urban,Approved
+971,LI3735,Male,No,Graduate,3,No,46020,38089,67829,36,Bad,Urban,Approved
+972,LI6081,Female,Yes,Not Graduate,1,Yes,36035,11245,40957,12,Bad,Urban,Approved
+973,LI2251,Male,No,Graduate,1,No,29064,19714,29303,60,Bad,Urban,Approved
+974,LI2440,Male,Yes,Not Graduate,1,No,42127,24833,33879,240,Bad,Urban,Approved
+975,LI4068,Male,No,Graduate,2,Yes,13810,25961,38244,120,Bad,Rural,Rejected
+976,LI5327,Male,No,Graduate,3,Yes,24328,29791,31861,120,Good,Urban,Approved
+977,LI9432,Female,Yes,Not Graduate,2,No,17773,27644,65863,240,Good,Urban,Approved
+978,LI2880,Male,No,Not Graduate,3,Yes,48710,38388,27822,24,Good,Urban,Rejected
+979,LI2626,Female,No,Graduate,2,No,10160,31237,41700,12,Bad,Rural,Approved
+980,LI4827,Female,Yes,Not Graduate,2,No,47996,14972,69624,24,Bad,Urban,Approved
+981,LI1293,Male,Yes,Not Graduate,2,Yes,10487,30331,27213,120,Good,Urban,Approved
+982,LI2420,Male,No,Not Graduate,3,Yes,25457,33279,47136,60,Good,Urban,Approved
+983,LI3036,Male,No,Not Graduate,3,No,49904,15604,50151,240,Bad,Rural,Rejected
+984,LI2914,Female,Yes,Graduate,1,No,24444,23240,69327,240,Bad,Urban,Approved
+985,LI9370,Female,Yes,Not Graduate,1,No,43316,13501,30617,240,Bad,Rural,Approved
+986,LI2531,Male,Yes,Not Graduate,3,Yes,16070,25265,47111,240,Bad,Urban,Rejected
+987,LI4167,Female,Yes,Graduate,2,No,33101,21002,26325,60,Good,Rural,Rejected
+988,LI7677,Male,Yes,Not Graduate,1,Yes,41206,18441,44790,12,Bad,Urban,Approved
+989,LI6613,Female,No,Graduate,2,No,13030,36175,46157,240,Bad,Urban,Approved
+990,LI5836,Female,Yes,Graduate,3,No,20428,26060,43400,24,Good,Urban,Approved
+991,LI3049,Female,No,Graduate,2,No,22502,26840,31674,240,Good,Rural,Rejected
+992,LI2127,Female,Yes,Not Graduate,3,No,11456,19518,39710,24,Bad,Rural,Rejected
+993,LI7906,Male,No,Not Graduate,3,Yes,14928,31593,43526,240,Good,Rural,Approved
+994,LI8391,Male,No,Not Graduate,3,No,33350,33339,48870,60,Bad,Urban,Rejected
+995,LI5700,Female,No,Graduate,1,No,30788,29110,45491,24,Bad,Urban,Rejected
+996,LI9597,Female,No,Graduate,1,Yes,40201,36757,53064,12,Bad,Urban,Rejected
+997,LI7455,Male,Yes,Not Graduate,1,Yes,34014,12504,66552,240,Bad,Urban,Rejected
+998,LI8922,Female,Yes,Not Graduate,3,No,34015,25884,55972,36,Good,Rural,Approved
+999,LI9998,Female,Yes,Not Graduate,2,Yes,33343,35015,34245,120,Good,Rural,Approved
